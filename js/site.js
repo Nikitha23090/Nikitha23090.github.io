@@ -44,7 +44,7 @@ document.addEventListener("keydown", (event) => {
 mobileViewport.addEventListener("change", () => setMenuOpen(false));
 setMenuOpen(false);
 
-const sections = document.querySelectorAll(".page-section[id]");
+const sections = [...document.querySelectorAll(".page-section[id]")];
 const navLinks = document.querySelectorAll(".side-nav a");
 
 if ("IntersectionObserver" in window) {
@@ -59,7 +59,53 @@ if ("IntersectionObserver" in window) {
         else link.removeAttribute("aria-current");
       }
     }
-  }, { threshold: 0.45 });
+  }, { threshold: 0, rootMargin: "-40% 0px -40% 0px" });
 
   sections.forEach((section) => sectionObserver.observe(section));
 }
+
+let pageTransitionInProgress = false;
+const desktopViewport = window.matchMedia("(min-width: 761px)");
+
+document.addEventListener("wheel", (event) => {
+  if (!desktopViewport.matches || event.ctrlKey || Math.abs(event.deltaY) < 30) return;
+
+  if (pageTransitionInProgress) {
+    event.preventDefault();
+    return;
+  }
+
+  const viewportMiddle = window.innerHeight / 2;
+  const currentIndex = sections.findIndex((section) => {
+    const bounds = section.getBoundingClientRect();
+    return bounds.top <= viewportMiddle && bounds.bottom > viewportMiddle;
+  });
+  if (currentIndex < 0) return;
+
+  const bounds = sections[currentIndex].getBoundingClientRect();
+  const direction = Math.sign(event.deltaY);
+  const snapOffset = Number.parseFloat(
+    getComputedStyle(document.documentElement).scrollPaddingTop,
+  ) || 0;
+  const atSectionBoundary = direction > 0
+    ? bounds.bottom <= window.innerHeight + snapOffset + 2
+    : bounds.top >= snapOffset - 2;
+
+  if (!atSectionBoundary) return;
+
+  const nextIndex = currentIndex + direction;
+  const nextSection = sections[nextIndex];
+  if (!nextSection) return;
+
+  event.preventDefault();
+  pageTransitionInProgress = true;
+  nextSection.scrollIntoView({
+    behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      ? "instant"
+      : "smooth",
+    block: "start",
+  });
+  window.setTimeout(() => {
+    pageTransitionInProgress = false;
+  }, 850);
+}, { passive: false });

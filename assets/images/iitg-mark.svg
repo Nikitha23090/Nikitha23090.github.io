@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img">
+  <circle cx="32" cy="32" r="30" fill="#00756f"/>
+  <circle cx="32" cy="32" r="25" fill="none" stroke="#fff" stroke-opacity=".72"/>
+  <text x="32" y="29" fill="#fff" font-family="Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">IIT</text>
+  <text x="32" y="45" fill="#c8ef65" font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">G</text>
+</svg>
