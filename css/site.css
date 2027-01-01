@@ -1882,6 +1882,10 @@ main {
 /* ==========================================================================
    Responsive Breakpoints (Consistent Spacious Experience Across All Screens)
    ========================================================================== */
+.mobile-lead-row {
+  display: contents;
+}
+
 .mobile-scene-stage {
   display: none;
   margin: 0;
@@ -1901,32 +1905,48 @@ main {
   .story-rail { display: none; }
   .story-col, .story-col-wide { width: 100%; }
 
-  /* On mobile & portrait tablets, move 3D cartoon scenes inline between Title and Content */
+  /* On mobile & portrait tablets, place description on the left and 3D cartoon character on the right */
   .bg-scenes-wrap { display: none; }
+
+  .mobile-lead-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
+    align-items: center;
+    gap: 10px;
+    margin: 12px 0 18px;
+  }
+
+  .mobile-lead-row .section-lead {
+    margin: 0;
+    font-size: 0.88rem;
+    line-height: 1.56;
+    position: relative;
+    z-index: 2;
+  }
 
   .mobile-scene-stage {
     display: flex;
-    justify-content: center;
+    justify-content: flex-end;
     align-items: center;
-    margin: 14px 0 18px;
+    margin: 0 -6px 0 0;
     pointer-events: none;
   }
 
   .mobile-scene-stage img {
-    width: min(100%, 460px);
-    height: clamp(205px, 30svh, 275px);
+    width: 100%;
+    height: clamp(178px, 24svh, 245px);
     object-fit: cover;
-    object-position: 82% 38%;
-    -webkit-mask-image: radial-gradient(ellipse 68% 64% at 54% 48%, #000 54%, rgba(0, 0, 0, 0.45) 79%, transparent 99%);
-    mask-image: radial-gradient(ellipse 68% 64% at 54% 48%, #000 54%, rgba(0, 0, 0, 0.45) 79%, transparent 99%);
+    object-position: 84% 36%;
+    -webkit-mask-image: radial-gradient(ellipse 56% 56% at 54% 50%, #000 58%, rgba(0, 0, 0, 0.48) 82%, transparent 99%);
+    mask-image: radial-gradient(ellipse 56% 56% at 54% 50%, #000 58%, rgba(0, 0, 0, 0.48) 82%, transparent 99%);
     animation: sceneFloat 8.5s ease-in-out infinite;
-    filter: saturate(1.05) contrast(1.02);
+    filter: saturate(1.06) contrast(1.02);
   }
 
   .mobile-scene-stage img.mobile-scene-edu {
-    object-position: 78% 40%;
-    -webkit-mask-image: radial-gradient(ellipse 72% 66% at 54% 48%, #000 56%, rgba(0, 0, 0, 0.46) 80%, transparent 99%);
-    mask-image: radial-gradient(ellipse 72% 66% at 54% 48%, #000 56%, rgba(0, 0, 0, 0.46) 80%, transparent 99%);
+    object-position: 86% 36%;
+    -webkit-mask-image: radial-gradient(ellipse 58% 58% at 54% 50%, #000 58%, rgba(0, 0, 0, 0.48) 82%, transparent 99%);
+    mask-image: radial-gradient(ellipse 58% 58% at 54% 50%, #000 58%, rgba(0, 0, 0, 0.48) 82%, transparent 99%);
   }
 
   /* Subtle ambient veil over the 3D starfield canvas on mobile */
