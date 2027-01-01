@@ -483,7 +483,7 @@ main {
   min-height: 100svh;
   display: flex;
   align-items: center;
-  padding-block: clamp(92px, 10vh, 124px) clamp(56px, 7vh, 88px);
+  padding-block: clamp(72px, 8.2svh, 102px) clamp(24px, 3.6svh, 48px);
 }
 
 /* Spacious Left Column so 3D Character & Geometry Always Have Clean Breathing Room */
@@ -1204,29 +1204,32 @@ main {
   min-height: 100svh;
   display: flex;
   align-items: center;
-  padding: clamp(72px, 8vh, 90px) 0 clamp(14px, 2vh, 24px);
+  padding: clamp(80px, 8.8svh, 92px) 0 clamp(8px, 1.2svh, 16px);
 }
 
 .projects-header-center {
   text-align: center;
   max-width: 740px;
-  margin: 0 auto 14px;
+  margin: 0 auto 6px;
 }
 
 .projects-header-center .eyebrow {
   justify-content: center;
+  margin-bottom: 5px;
 }
 
 .projects-header-center .section-lead {
-  margin-inline: auto;
-  max-width: 62ch;
+  margin: 5px auto 0;
+  max-width: 66ch;
+  font-size: clamp(0.8rem, 0.92vw, 0.92rem);
+  line-height: 1.5;
 }
 
 .projects-toolbar {
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-top: 12px;
+  margin-top: 7px;
 }
 
 .monitor-bank-bar {
@@ -1238,13 +1241,13 @@ main {
 }
 
 .bank-btn {
-  padding: 6px 14px;
+  padding: 5px 14px;
   border: 0;
   border-radius: 999px;
   background: transparent;
   color: var(--ink-secondary);
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.69rem;
   font-weight: 600;
   transition: background-color 0.2s ease, color 0.2s ease;
 }
@@ -1255,13 +1258,14 @@ main {
   box-shadow: inset 0 0 0 1px var(--accent-border);
 }
 
-/* Unified 16:9 Studio Stage: Wide Desk + Center Quad-Monitor VESA Stand + 4 Physical Studio Displays + 4-Quadrant Head Rig */
+/* Unified 16:9 Studio Stage: Scales Cleanly to BOTH Viewport Width & Height So Full Desk Fits on One Page */
 .workstation-stage {
   position: relative;
-  width: min(1040px, calc(100% - 168px));
+  width: min(1040px, calc(100% - 168px), calc((100svh - 234px) * 16 / 9));
   aspect-ratio: 16 / 9;
   margin: 0 auto;
   perspective: 1650px;
+  container-type: inline-size;
 }
 
 .quad-rig-layer {
@@ -1332,7 +1336,7 @@ main {
 .monitor-bezel {
   position: relative;
   border-radius: 4px;
-  padding: 6px 6px 0;
+  padding: clamp(4px, 0.55cqw, 6px) clamp(4px, 0.55cqw, 6px) 0;
   background: linear-gradient(180deg, #2d3440 0%, #171d26 60%, #11161e 100%);
   border: 1.5px solid rgba(255, 255, 255, 0.14);
   box-shadow:
@@ -1358,21 +1362,21 @@ main {
   background: radial-gradient(ellipse 92% 88% at 50% 18%, #0e1726 0%, #060a12 100%);
   border: 1px solid rgba(0, 0, 0, 0.92);
   border-radius: 2px;
-  padding: 9px 10px;
+  padding: clamp(5px, 0.85cqw, 9px) clamp(6px, 0.95cqw, 10px);
 }
 
 /* Nested Frosted Executive Project Card Floating Inside the LCD Screen */
 .monitor-screen-inner {
   display: grid;
   grid-template-columns: minmax(0, 1.42fr) minmax(0, 0.78fr);
-  gap: 10px;
+  gap: clamp(6px, 0.95cqw, 10px);
   align-items: center;
-  padding: 11px 12px;
+  padding: clamp(7px, 1.0cqw, 11px) clamp(8px, 1.15cqw, 12px);
   border-radius: 10px;
   background: linear-gradient(155deg, rgba(16, 25, 42, 0.72) 0%, rgba(10, 17, 30, 0.82) 100%);
   border: 1px solid rgba(226, 232, 240, 0.13);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
-  min-height: 136px;
+  min-height: clamp(98px, 13.0cqw, 136px);
   transition: opacity 0.18s ease, transform 0.18s ease, border-color 0.28s ease, box-shadow 0.28s ease;
 }
 
@@ -1391,7 +1395,7 @@ main {
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 5px;
+  gap: clamp(3px, 0.48cqw, 5px);
 }
 
 .monitor-meta-row {
@@ -1403,7 +1407,7 @@ main {
 
 .mon-id {
   font-family: var(--font-mono);
-  font-size: 0.56rem;
+  font-size: clamp(0.48rem, 0.8cqw, 0.56rem);
   font-weight: 600;
   letter-spacing: 0.05em;
   color: var(--accent);
@@ -1415,7 +1419,7 @@ main {
 
 .mon-slot-tag {
   font-family: var(--font-mono);
-  font-size: 0.52rem;
+  font-size: clamp(0.46rem, 0.74cqw, 0.52rem);
   font-weight: 600;
   letter-spacing: 0.08em;
   color: var(--ink-muted);
@@ -1429,17 +1433,17 @@ main {
 .monitor-screen-copy h3 {
   margin: 0;
   font-family: var(--font-display);
-  font-size: 0.94rem;
+  font-size: clamp(0.75rem, 1.32cqw, 0.94rem);
   font-weight: 700;
   letter-spacing: -0.02em;
   color: #f8fafc;
-  line-height: 1.18;
+  line-height: 1.16;
 }
 
 .monitor-oneliner {
   margin: 0;
-  font-size: 0.71rem;
-  line-height: 1.42;
+  font-size: clamp(0.61rem, 1.0cqw, 0.71rem);
+  line-height: 1.38;
   color: var(--ink-secondary);
   display: -webkit-box;
   -webkit-line-clamp: 2;
@@ -1452,23 +1456,23 @@ main {
 }
 
 .monitor-screen-copy .chip {
-  padding: 1.5px 6px;
-  font-size: 0.58rem;
+  padding: 1px clamp(4px, 0.58cqw, 6px);
+  font-size: clamp(0.5rem, 0.82cqw, 0.58rem);
 }
 
 .monitor-actions {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 6px;
-  margin-top: 2px;
+  gap: clamp(4px, 0.55cqw, 6px);
+  margin-top: 1px;
 }
 
 .mon-details-btn,
 .mon-link-btn {
-  padding: 4px 10px !important;
-  font-size: 0.67rem !important;
-  min-height: 26px;
+  padding: clamp(2px, 0.36cqw, 4px) clamp(7px, 0.95cqw, 10px) !important;
+  font-size: clamp(0.57rem, 0.92cqw, 0.67rem) !important;
+  min-height: clamp(21px, 2.5cqw, 26px);
 }
 
 .monitor-screen-preview {
@@ -1769,19 +1773,19 @@ main {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin-top: 22px;
-  margin-bottom: 20px;
+  margin-top: 14px;
+  margin-bottom: 14px;
 }
 
 .layer-pill {
-  padding: 8px 15px;
+  padding: 7px 14px;
   border-radius: 999px;
   border: 1px solid var(--border-strong);
   background: var(--glass);
   backdrop-filter: blur(14px);
   color: var(--ink-secondary);
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.72rem;
   font-weight: 600;
   transition: all 0.22s var(--ease-out);
 }
@@ -1800,13 +1804,13 @@ main {
 
 .skills-stage-grid {
   display: grid;
-  grid-template-columns: 0.95fr 1.05fr;
-  gap: 20px;
+  grid-template-columns: 0.88fr 1.12fr;
+  gap: 18px;
   align-items: stretch;
 }
 
 .iso-stage-card {
-  padding: 20px 22px 16px;
+  padding: 15px 18px 12px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -1818,15 +1822,15 @@ main {
   justify-content: space-between;
   gap: 10px;
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.66rem;
   color: var(--ink-muted);
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
 
 .skills-iso-svg {
   width: 100%;
-  max-width: min(430px, 100%);
-  max-height: 365px;
+  max-width: min(390px, 100%);
+  max-height: min(330px, 44svh);
   height: auto;
   margin-inline: auto;
   overflow: visible;
@@ -1874,16 +1878,16 @@ main {
 }
 
 .iso-stage-hint {
-  margin: 8px 0 0;
+  margin: 4px 0 0;
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.68rem;
   color: var(--accent);
   text-align: center;
 }
 
 /* Right Detail Card */
 .layer-detail-card {
-  padding: 24px 26px;
+  padding: 18px 20px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -1898,16 +1902,16 @@ main {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 }
 
 .layer-badge {
   display: inline-flex;
   align-items: center;
-  padding: 4px 10px;
+  padding: 3px 9px;
   border-radius: 999px;
   font-family: var(--font-mono);
-  font-size: 0.64rem;
+  font-size: 0.62rem;
   font-weight: 700;
   letter-spacing: 0.08em;
 }
@@ -1919,33 +1923,34 @@ main {
 
 .layer-count {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.66rem;
   color: var(--ink-muted);
 }
 
 .layer-detail-panel h3 {
-  margin: 0 0 6px;
+  margin: 0 0 4px;
   font-family: var(--font-display);
-  font-size: 1.48rem;
+  font-size: 1.35rem;
   font-weight: 700;
   letter-spacing: -0.025em;
 }
 
 .layer-summary {
-  margin: 0 0 18px;
-  font-size: 0.88rem;
+  margin: 0 0 12px;
+  font-size: 0.84rem;
   color: var(--ink-secondary);
-  line-height: 1.6;
+  line-height: 1.52;
 }
 
 .layer-stack-grid {
   display: grid;
-  gap: 10px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
 }
 
 .stack-item {
-  padding: 12px 14px;
-  border-radius: 12px;
+  padding: 10px 12px;
+  border-radius: 11px;
   background: var(--glass-subtle);
   border: 1px solid var(--border);
 }
@@ -1953,15 +1958,15 @@ main {
 .stack-item strong {
   display: block;
   font-family: var(--font-display);
-  font-size: 0.92rem;
+  font-size: 0.88rem;
   color: var(--ink);
-  margin-bottom: 3px;
+  margin-bottom: 2px;
 }
 
 .stack-item span {
   display: block;
-  font-size: 0.82rem;
-  line-height: 1.55;
+  font-size: 0.77rem;
+  line-height: 1.44;
   color: var(--ink-secondary);
 }
 
@@ -2053,18 +2058,18 @@ main {
 }
 
 .edu-exec-card {
-  margin-top: 18px;
-  padding: 14px;
+  margin-top: 12px;
+  padding: 12px;
 }
 
 .edu-degree-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
+  gap: 10px;
 }
 
 .edu-degree-subcard {
-  padding: 16px 18px;
+  padding: 13px 15px;
   border-radius: 13px;
   background: rgba(7, 12, 24, 0.68);
   border: 1px solid var(--border);
@@ -2083,11 +2088,11 @@ main {
 .edu-sub-kicker {
   display: block;
   font-family: var(--font-mono);
-  font-size: 0.64rem;
+  font-size: 0.62rem;
   font-weight: 700;
   letter-spacing: 0.1em;
   color: var(--accent);
-  margin-bottom: 5px;
+  margin-bottom: 4px;
 }
 
 .edu-degree-minor .edu-sub-kicker {
@@ -2095,9 +2100,9 @@ main {
 }
 
 .edu-degree-subcard h3 {
-  margin: 0 0 4px;
+  margin: 0 0 3px;
   font-family: var(--font-display);
-  font-size: 1.18rem;
+  font-size: 1.12rem;
   font-weight: 700;
   letter-spacing: -0.02em;
   color: var(--ink);
@@ -2105,22 +2110,22 @@ main {
 
 .edu-degree-subcard p {
   margin: 0;
-  font-size: 0.85rem;
+  font-size: 0.82rem;
   color: var(--ink-secondary);
 }
 
 .honors-grid {
-  margin-top: 14px;
+  margin-top: 10px;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
+  gap: 10px;
 }
 
 .honor-card {
-  padding: 15px 16px;
+  padding: 12px 14px;
   display: flex;
   align-items: flex-start;
-  gap: 13px;
+  gap: 12px;
   transition: transform 0.22s var(--ease-out), border-color 0.2s ease;
 }
 
@@ -2217,8 +2222,10 @@ main {
 }
 
 .resume-centered-col .section-lead {
-  margin-inline: auto;
-  max-width: 62ch;
+  margin: 8px auto 0;
+  max-width: 64ch;
+  font-size: 0.9rem;
+  line-height: 1.55;
 }
 
 .resume-controls {
@@ -2227,8 +2234,8 @@ main {
   align-items: center;
   justify-content: center;
   gap: 10px;
-  margin-top: 20px;
-  margin-bottom: 18px;
+  margin-top: 12px;
+  margin-bottom: 12px;
 }
 
 .view-switcher {
@@ -2261,16 +2268,18 @@ main {
 }
 
 .resume-iframe-wrap {
-  height: min(640px, 66vh);
+  height: clamp(310px, calc(100svh - 322px), 550px);
   background: rgba(7, 11, 20, 0.45);
 }
 
 .resume-iframe-wrap iframe { width: 100%; height: 100%; border: 0; }
 
 .resume-snapshot {
-  padding: 24px 26px;
+  padding: 18px 22px;
   display: grid;
-  gap: 18px;
+  gap: 12px;
+  max-height: clamp(310px, calc(100svh - 322px), 550px);
+  overflow-y: auto;
 }
 
 .resume-snapshot h4 {
@@ -2605,9 +2614,67 @@ main {
   padding: 0;
 }
 
+/* Short-Height Laptop Browser Windows (e.g. 13"-15" Laptops with Chrome Bookmarks Bar: ~660-780px tall) */
+@media (max-height: 780px) and (min-width: 961px) {
+  .site-header-wrap { top: 8px; }
+  .site-header { height: 52px; }
+  .section {
+    padding-block: clamp(66px, 8.2svh, 78px) clamp(14px, 2.2svh, 24px);
+  }
+  .section-title { font-size: clamp(1.85rem, 2.9vw, 2.55rem); }
+  .eyebrow { margin-bottom: 6px; font-size: 0.68rem; }
+  .section-lead { margin-top: 6px; font-size: 0.84rem; line-height: 1.5; }
+
+  /* Chapter 03 Projects: Fit Full Header + 4 Monitors + VESA Stand + Coder + Desk in <= 700px Height */
+  .projects-section { padding-block: 0; }
+  .projects-sticky-stage { padding: 66px 0 8px; }
+  .projects-header-center { margin-bottom: 4px; }
+  .projects-header-center .section-lead {
+    margin-top: 4px;
+    font-size: 0.8rem;
+    line-height: 1.42;
+  }
+  .projects-toolbar { margin-top: 5px; }
+  .workstation-stage {
+    width: min(980px, calc(100% - 168px), calc((100svh - 214px) * 16 / 9));
+  }
+  .monitor-screen-inner {
+    min-height: clamp(86px, 12.2cqw, 124px);
+    padding: clamp(6px, 0.88cqw, 10px) clamp(7px, 1.0cqw, 11px);
+  }
+  .monitor-screen-copy h3 { font-size: clamp(0.72rem, 1.24cqw, 0.9rem); }
+  .monitor-oneliner { font-size: clamp(0.58rem, 0.94cqw, 0.68rem); line-height: 1.32; }
+  .monitor-chin { height: 9px; }
+
+  /* Chapter 04 Architecture Stack: Fit All 4 Isometric Layers + All 6 Tech Cards in <= 700px Height */
+  .layer-pill-bar { margin: 10px 0 10px; gap: 6px; }
+  .layer-pill { padding: 5px 12px; font-size: 0.69rem; }
+  .iso-stage-card { padding: 12px 14px 10px; }
+  .skills-iso-svg { max-height: min(290px, 41svh); }
+  .layer-detail-card { padding: 14px 16px; }
+  .layer-detail-panel h3 { font-size: 1.22rem; }
+  .layer-summary { margin-bottom: 10px; font-size: 0.8rem; line-height: 1.45; }
+  .layer-stack-grid { gap: 7px; }
+  .stack-item { padding: 8px 10px; }
+  .stack-item strong { font-size: 0.82rem; }
+  .stack-item span { font-size: 0.72rem; line-height: 1.38; }
+
+  /* Chapter 05 Education & Honors */
+  .iitg-orbit-stage { width: min(200px, 27svh); }
+  .edu-exec-card { margin-top: 10px; padding: 10px; }
+  .edu-degree-subcard { padding: 10px 12px; }
+  .honors-grid { margin-top: 8px; gap: 8px; }
+  .honor-card { padding: 10px 12px; }
+
+  /* Chapter 06 Executive Dossier */
+  .resume-controls { margin: 8px 0 8px; }
+  .resume-iframe-wrap { height: clamp(290px, calc(100svh - 270px), 490px); }
+  .resume-snapshot { max-height: clamp(290px, calc(100svh - 270px), 490px); }
+}
+
 @media (max-width: 1220px) {
   .exp-section-shell { width: min(920px, calc(100% - 148px)); }
-  .workstation-stage { width: min(1020px, calc(100% - 148px)); }
+  .workstation-stage { width: min(1020px, calc(100% - 148px), calc((100svh - 234px) * 16 / 9)); }
   .skills-shell { width: min(1020px, calc(100% - 148px)); }
   .edu-showcase-grid { width: min(1020px, calc(100% - 130px)); margin-inline: auto; }
 }
@@ -2623,10 +2690,10 @@ main {
   .bg-scene-img-contact { width: min(21vw, 240px); height: min(29vh, 200px); }
   .monitor-screen-inner { grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.72fr); gap: 8px; }
   .skills-shell { width: min(960px, calc(100% - 136px)); }
-  .skills-stage-grid { grid-template-columns: minmax(270px, 0.92fr) minmax(0, 1.08fr); gap: 16px; }
-  .iso-stage-card { padding: 16px 16px 14px; }
-  .layer-detail-card { padding: 18px 20px; }
-  .skills-iso-svg { max-width: min(360px, 100%); max-height: 310px; }
+  .skills-stage-grid { grid-template-columns: minmax(250px, 0.86fr) minmax(0, 1.14fr); gap: 14px; }
+  .iso-stage-card { padding: 14px 14px 12px; }
+  .layer-detail-card { padding: 16px 18px; }
+  .skills-iso-svg { max-width: min(350px, 100%); max-height: min(300px, 42svh); }
 }
 
 @media (max-width: 960px) {
@@ -2646,6 +2713,7 @@ main {
     width: 100%;
     aspect-ratio: auto;
     perspective: none;
+    container-type: normal;
     display: flex;
     flex-direction: column;
     gap: 16px;
@@ -2765,78 +2833,360 @@ main {
 
 @media (max-width: 720px) {
   html { font-size: 14px; }
-  .site-header-wrap { padding-inline: 12px; top: 10px; }
-  .site-header { height: 54px; padding-inline: 12px; }
+  .site-header-wrap { padding-inline: 12px; top: 8px; }
+  .site-header { height: 50px; padding-inline: 12px; }
   .brand-text { min-width: 0; }
   .nav-resume-btn { display: none; }
 
-  /* Compact top-right revolving Google orbit on mobile (70% heading / 30% orbit) */
+  .section,
+  .hero-section,
+  .contact-section {
+    padding-top: 68px;
+    padding-bottom: 20px;
+  }
+  .projects-section { padding-top: 0; padding-bottom: 0; }
+  .contact-section {
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-bottom: 16px;
+  }
+  .eyebrow { margin-bottom: 5px; font-size: 0.62rem; }
+  .section-title { font-size: 1.66rem; line-height: 1.08; }
+  .section-lead { margin-top: 5px; font-size: 0.78rem; line-height: 1.44; }
+
+  /* Chapter 01 Intro: Keep Crisp Single-Page Fit */
+  .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 18px; }
+
+  /* Chapter 02 Career Map: Visible Smooth Wavy Line + Compact 3-Card Fit on 1 Mobile Page */
   .exp-header-simple {
     max-width: 100%;
-    padding-right: 118px;
-    margin-bottom: 18px;
+    padding-right: 112px;
+    margin-bottom: 10px;
+    min-height: 104px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
   }
   .exp-google-backdrop {
-    top: 4px;
-    right: -6px;
-    width: 114px;
-    height: 114px;
+    top: 2px;
+    right: -4px;
+    width: 106px;
+    height: 106px;
   }
-  .google-bg-orbit-outer { width: 96px; height: 96px; }
-  .google-bg-orbit-inner { width: 62px; height: 62px; }
-  .google-bg-center-g { width: 38px; height: 38px; }
-  .sat-forms { transform: rotate(-90deg) translate(48px) rotate(90deg); }
-  .sat-docs  { transform: rotate(30deg) translate(48px) rotate(-30deg); }
-  .sat-tv    { transform: rotate(150deg) translate(48px) rotate(-150deg); }
+  .google-bg-orbit-outer { width: 90px; height: 90px; }
+  .google-bg-orbit-inner { width: 58px; height: 58px; }
+  .google-bg-center-g { width: 34px; height: 34px; }
+  .sat-forms { transform: rotate(-90deg) translate(45px) rotate(90deg); }
+  .sat-docs  { transform: rotate(30deg) translate(45px) rotate(-30deg); }
+  .sat-tv    { transform: rotate(150deg) translate(45px) rotate(-150deg); }
   .orbit-satellite-upright { padding: 3px; gap: 0; }
   .orbit-satellite-upright em { display: none; }
-  .orbit-satellite-upright svg { width: 13px; height: 13px; }
+  .orbit-satellite-upright svg { width: 12px; height: 12px; }
 
-  /* Compact Full-Width Wavy Career Map Cards on Mobile */
-  .career-wave-svg { width: 54px; left: -6px; opacity: 0.7; }
+  .career-wave-svg {
+    width: 30px;
+    left: 0;
+    top: 14px;
+    bottom: 18px;
+    opacity: 0.92;
+  }
+  .career-roadmap-list { gap: 9px; }
   .career-node,
   .career-node-wave-mid {
-    padding-left: 0;
-    padding-top: 26px;
+    padding-left: 26px;
+    padding-top: 17px;
   }
   .career-year-pin,
   .career-node-wave-mid .career-year-pin {
-    left: 12px;
+    left: 26px;
     top: 0;
-    min-width: 64px;
-    padding: 3px 9px;
-    font-size: 0.62rem;
+    min-width: 54px;
+    padding: 2px 8px;
+    font-size: 0.56rem;
   }
   .career-trigger {
+    position: relative;
     flex-direction: column;
     align-items: stretch;
-    gap: 11px;
-    padding: 14px;
+    gap: 6px;
+    padding: 10px 11px;
   }
-  .career-expand-pill { align-self: flex-end; }
+  .career-trigger-left { gap: 9px; align-items: flex-start; }
+  .product-logo-badge { width: 32px; height: 32px; border-radius: 9px; }
+  .product-logo-badge svg { width: 17px; height: 17px; }
+  .career-step-code { font-size: 0.52rem; padding-right: 68px; }
+  .career-title { font-size: 0.88rem; line-height: 1.22; margin-top: 2px; }
+  .career-oneliner {
+    font-size: 0.7rem;
+    line-height: 1.36;
+    margin-top: 3px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .career-mini-chips { gap: 4px; margin-top: 5px; }
+  .career-mini-chips .chip { padding: 2px 6px; font-size: 0.55rem; }
+  .career-expand-pill {
+    position: absolute;
+    top: 9px;
+    right: 9px;
+    padding: 3px 8px;
+    font-size: 0.58rem;
+    gap: 4px;
+  }
+  .career-expand-pill svg { width: 10px; height: 10px; }
   .exec-metric-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
-  .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .monitors-rig { grid-template-columns: minmax(0, 1fr); }
-  .monitor-screen-inner { grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.75fr); min-height: 130px; }
+  /* Chapter 03 Projects: 2x2 Compact Physical Studio Monitors Fitting All 4 Builds on 1 Mobile Page */
+  .projects-sticky-stage { padding: 68px 0 18px; }
+  .projects-header-center { margin-bottom: 8px; }
+  .projects-header-center .section-lead { font-size: 0.74rem; line-height: 1.38; margin-top: 4px; }
+  .projects-toolbar { margin-top: 7px; }
+  .bank-btn { padding: 4px 12px; font-size: 0.65rem; }
 
-  .edu-degree-grid,
-  .honors-grid,
-  .contact-links-grid,
-  .quick-note-inputs { grid-template-columns: minmax(0, 1fr); }
-  .iitg-orbit-stage { width: 158px; }
+  .monitors-rig {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .monitor-bezel { padding: 4px 4px 0; border-radius: 4px; }
+  .monitor-lcd { padding: 4px; }
+  .monitor-screen-inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+    padding: 7px;
+    min-height: auto;
+    border-radius: 7px;
+  }
+  .monitor-screen-preview {
+    order: -1;
+    width: 100%;
+    height: 66px;
+    aspect-ratio: auto;
+    border-radius: 5px;
+  }
+  .monitor-screen-copy { gap: 3px; }
+  .mon-id { font-size: 0.45rem; }
+  .mon-slot-tag { font-size: 0.43rem; padding: 1px 4px; }
+  .monitor-screen-copy h3 {
+    font-size: 0.74rem;
+    line-height: 1.18;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    min-height: 1.75em;
+  }
+  .monitor-oneliner {
+    font-size: 0.6rem;
+    line-height: 1.3;
+    -webkit-line-clamp: 2;
+    min-height: 2.6em;
+  }
+  .monitor-screen-copy .chip-row { gap: 3px; flex-wrap: nowrap; overflow: hidden; }
+  .monitor-screen-copy .chip { padding: 1px 5px; font-size: 0.49rem; white-space: nowrap; }
+  .monitor-screen-copy .chip:nth-child(n+3) { display: none; }
+  .monitor-actions { gap: 4px; margin-top: 2px; flex-wrap: nowrap; }
+  .mon-details-btn,
+  .mon-link-btn {
+    padding: 2px 6px !important;
+    font-size: 0.54rem !important;
+    min-height: 22px;
+    white-space: nowrap;
+  }
+  .monitor-chin { height: 8px; margin: 0 -4px; padding: 0 7px; }
+  .monitor-chin-dots i { width: 2.5px; height: 2.5px; }
 
-  .resume-iframe-wrap { height: 460px; }
-  .coffee-farewell-pill { flex-direction: column; align-items: flex-start; gap: 6px; }
-}
+  /* Chapter 04 Architecture Stack: Clean 2x2 Layer Tabs + Compact 4-Layer SVG + 2-Col Tech Grid on 1 Mobile Page */
+  .layer-pill-bar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+    margin: 9px 0 9px;
+  }
+  .layer-pill {
+    padding: 5px 7px;
+    font-size: 0.61rem;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .skills-stage-grid { gap: 9px; }
+  .iso-stage-card { padding: 8px 10px 6px; }
+  .iso-stage-bar { font-size: 0.56rem; margin-bottom: 2px; }
+  .skills-iso-svg { max-width: 245px; max-height: 175px; }
+  .iso-stage-hint { font-size: 0.56rem; margin-top: 2px; }
+  .layer-detail-card { padding: 10px 11px; }
+  .layer-detail-head { margin-bottom: 4px; }
+  .layer-badge { font-size: 0.54rem; padding: 2px 7px; }
+  .layer-count { font-size: 0.58rem; }
+  .layer-detail-panel h3 { font-size: 1.02rem; margin-bottom: 2px; }
+  .layer-summary {
+    font-size: 0.71rem;
+    line-height: 1.36;
+    margin-bottom: 8px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .layer-stack-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .stack-item { padding: 6px 8px; border-radius: 9px; }
+  .stack-item strong { font-size: 0.74rem; margin-bottom: 1px; }
+  .stack-item span {
+    font-size: 0.61rem;
+    line-height: 1.32;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
 
-@media (max-width: 440px) {
-  .monitor-screen-inner { grid-template-columns: minmax(0, 1fr); }
-  .monitor-screen-preview { width: 100%; max-height: 168px; }
+  /* Chapter 05 Education & Honors: Mobile-Only Heading-Left + IITG-Crest-Right + 2-Col Degree + 2x2 Honors on 1 Page */
+  .edu-showcase-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 108px;
+    column-gap: 10px;
+    row-gap: 0;
+    align-items: center;
+  }
+  .edu-content-col { display: contents; }
+  .edu-content-col > .eyebrow {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: start;
+    padding-top: 6px;
+    margin-bottom: 0;
+  }
+  .edu-content-col > .section-title {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: start;
+    padding-top: 25px;
+    font-size: 1.42rem;
+    line-height: 1.12;
+  }
+  .edu-orbit-col {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: center;
+    gap: 5px;
+    max-width: 108px;
+  }
+  .iitg-orbit-stage { width: 84px; }
+  .iitg-class-pill {
+    font-size: 0.44rem;
+    padding: 3px 6px;
+    letter-spacing: 0.03em;
+    line-height: 1.28;
+    text-align: center;
+    white-space: normal;
+  }
+  .edu-exec-card {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    margin-top: 12px;
+    padding: 9px;
+  }
+  .edu-degree-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .edu-degree-subcard { padding: 9px 10px; border-radius: 10px; }
+  .edu-sub-kicker { font-size: 0.52rem; margin-bottom: 3px; }
+  .edu-degree-subcard h3 { font-size: 0.92rem; margin-bottom: 2px; }
+  .edu-degree-subcard p { font-size: 0.68rem; line-height: 1.32; }
+  .honors-grid {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 10px;
+  }
+  .honor-card {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px;
+    gap: 6px;
+  }
+  .honor-brand-badge { width: 32px; height: 32px; border-radius: 9px; }
+  .honor-brand-badge svg { width: 17px; height: 17px; }
+  .uber-wordmark { font-size: 0.56rem; }
+  .honor-kicker { font-size: 0.49rem; }
+  .honor-card h4 { font-size: 0.78rem; line-height: 1.22; }
+  .honor-card p { font-size: 0.63rem; line-height: 1.36; }
+
+  /* Chapter 06 Executive Dossier: Clean Single-Page Fit */
+  .resume-controls { margin: 10px 0; gap: 7px; }
+  .resume-iframe-wrap { height: 390px; }
+  .resume-snapshot { max-height: 390px; padding: 14px 15px; gap: 10px; }
+  .resume-bar { padding: 8px 12px; font-size: 0.68rem; gap: 6px; }
+
+  /* Chapter 07 Contact: Compact 70/30 Coffee Girl + Smart 3-Row Contacts + Quick Note + Footer on 1 Page */
+  .mobile-lead-row-compact { margin: 5px 0 9px; gap: 8px; }
+  .mobile-lead-row-compact .section-lead { font-size: 0.76rem; line-height: 1.4; }
+  .mobile-scene-stage { margin: 0; }
+  .mobile-scene-contact img { height: 92px; object-position: 76% 36%; }
+
+  .contact-links-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+    margin-top: 2px;
+  }
+  .contact-links-grid > .contact-row:nth-child(1),
+  .contact-links-grid > .contact-row:nth-child(2) {
+    grid-column: 1 / -1;
+  }
+  .contact-row { padding: 8px 10px; gap: 8px; border-radius: 12px; }
+  .contact-main { gap: 8px; min-width: 0; }
+  .contact-icon { width: 28px; height: 28px; border-radius: 8px; }
+  .contact-icon svg { width: 14px; height: 14px; }
+  .contact-label { font-size: 0.54rem; }
+  .contact-val {
+    font-size: 0.74rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .copy-icon-btn { width: 28px; height: 28px; border-radius: 8px; }
+
+  .quick-note-card { margin-top: 8px; padding: 10px 11px; border-radius: 13px; }
+  .quick-note-head { margin-bottom: 6px; }
+  .quick-note-kicker, .quick-note-status { font-size: 0.58rem; }
+  .quick-note-inputs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+    margin-bottom: 8px;
+  }
+  .note-input { padding: 7px 9px; font-size: 0.74rem; border-radius: 9px; }
+  .quick-note-foot { gap: 6px; flex-wrap: nowrap; }
+  .quick-note-loc { font-size: 0.68rem; white-space: nowrap; }
+  .quick-note-actions { gap: 6px; }
+  .quick-note-actions .btn-sm { min-height: 29px; padding: 0 10px; font-size: 0.68rem; }
+
+  .coffee-farewell-pill {
+    margin-top: 8px;
+    padding: 7px 11px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    font-size: 0.68rem;
+    gap: 8px;
+  }
+  .coffee-farewell-pill strong { font-size: 0.64rem; }
+  .site-footer { margin-top: 14px; padding-top: 10px; font-size: 0.63rem; }
 }
 
 @media (max-width: 350px) {
-  .kpi-grid { grid-template-columns: 1fr; }
+  .kpi-grid,
+  .monitors-rig,
+  .edu-degree-grid,
+  .honors-grid,
+  .layer-stack-grid { grid-template-columns: 1fr; }
 }
 
 @media (prefers-reduced-motion: reduce) {
