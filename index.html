@@ -4,50 +4,41 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#070b14">
-    <meta name="description" content="Nikitha Reddy — Software Engineer (Full-Stack & GenAI) at Google Bengaluru and IIT Guwahati alumna. Interactive 3D portfolio showcasing consumer & GenAI launches serving 4.5M+ monthly responders.">
+    <meta name="description" content="Nikitha Reddy — Software Engineer (Full-Stack & GenAI) at Google Bengaluru and IIT Guwahati alumna. Interactive portfolio showcasing consumer & GenAI launches serving 4.5M+ monthly responders.">
     <meta property="og:title" content="Nikitha Reddy — Software Engineer (Full-Stack & GenAI) | Google">
-    <meta property="og:description" content="3.5+ years at Google shipping full-stack & 28-language GenAI features for Google Forms serving 4.5M+ monthly responders. IIT Guwahati (B.Tech + CS Minor).">
+    <meta property="og:description" content="3.5+ years at Google shipping full-stack & 28-language GenAI features for Google Forms serving 4.5M+ monthly responders. IIT Guwahati (B.Tech ECE + Minor CSE).">
     <meta property="og:type" content="website">
-    <title>Nikitha Reddy — Software Engineer | Interactive 3D Story</title>
+    <title>Nikitha Reddy — Software Engineer | Interactive Portfolio</title>
     <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/site.css?v=4">
+    <link rel="stylesheet" href="css/site.css?v=11">
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- Fixed Interactive 3D Background Stage -->
+    <!-- Fixed Executive Ambient Aurora Background Stage -->
     <div class="bg-stage" id="bg-stage" aria-hidden="true">
-      <!-- Layer 1: Stylized 3D Cartoon Girl Background Scenes (Mouse-tilt + Scroll cross-fade) -->
+      <!-- Fixed Right-Side 3D Cartoon Layers (Intro as-is + Compact Contact Farewell) -->
       <div class="bg-scenes-wrap" id="bg-scenes-wrap">
         <div class="bg-scene is-active" data-scene="about">
-          <img class="bg-scene-img" src="assets/images/scenes/hero-3d.webp" alt="" width="1344" height="756">
+          <img class="bg-scene-img" src="assets/images/scenes/hero-3d.webp?v=10" alt="" width="1344" height="756">
         </div>
-        <div class="bg-scene" data-scene="experience">
-          <img class="bg-scene-img" src="assets/images/scenes/experience-3d.webp" alt="" width="1344" height="756">
-        </div>
-        <div class="bg-scene" data-scene="projects">
-          <img class="bg-scene-img" src="assets/images/scenes/projects-3d.webp" alt="" width="1344" height="756">
-        </div>
-        <div class="bg-scene" data-scene="education">
-          <img class="bg-scene-img bg-scene-img-edu" src="assets/images/scenes/education-3d.webp" alt="" width="1344" height="756">
-        </div>
-        <div class="bg-scene" data-scene="contact">
-          <img class="bg-scene-img" src="assets/images/scenes/contact-3d.webp" alt="" width="1344" height="756">
+        <div class="bg-scene bg-scene-contact" data-scene="contact">
+          <img class="bg-scene-img bg-scene-img-contact" src="assets/images/scenes/contact-3d.webp" alt="" width="1344" height="756">
         </div>
       </div>
 
-      <!-- Layer 2: Real-Time 60fps Interactive 3D World Canvas -->
+      <!-- Smooth Ambient Aurora Canvas (Zero Wireframe Clutter) -->
       <canvas id="world-3d"></canvas>
 
-      <!-- Layer 3: Subtle Contrast Scrims -->
+      <!-- Subtle Contrast Scrims -->
       <div class="bg-scrim-left"></div>
       <div class="bg-scrim-vignette"></div>
     </div>
 
-    <!-- Floating Pill Navigation -->
+    <!-- Fixed Floating Pill Navigation -->
     <div class="site-header-wrap">
       <header class="site-header" id="site-header">
         <a class="brand" href="#about" aria-label="Nikitha Reddy, home">
@@ -104,7 +95,7 @@
       <a href="#contact">Contact <span>07</span></a>
     </nav>
 
-    <!-- Right-side Chapter Progress Rail -->
+    <!-- Glowing Right-Side Navigation Dots -->
     <aside class="story-rail" aria-label="Story chapters">
       <a class="active" href="#about"><span class="story-rail-label">Intro</span><span class="story-rail-dot"></span></a>
       <a href="#experience"><span class="story-rail-label">Experience</span><span class="story-rail-dot"></span></a>
@@ -117,7 +108,7 @@
 
     <main id="main">
       <!-- ================================================================
-           CHAPTER 01 · INTRO / ABOUT
+           CHAPTER 01 · INTRO / ABOUT (KEPT AS-IS)
            ================================================================ -->
       <section class="section hero-section" id="about" aria-labelledby="hero-title">
         <div class="container">
@@ -137,19 +128,19 @@
               <em>building scalable Full-Stack &amp; GenAI products.</em>
             </h1>
 
-            <div class="mobile-lead-row">
+            <div class="mobile-lead-row mobile-lead-row-intro">
               <p class="section-lead">
                 Software Engineer with <strong>3.5+ years at Google Bengaluru</strong> and a B.Tech (CS Minor) from <strong>IIT Guwahati</strong>.
                 Shipping end-to-end consumer features, Java REST APIs, and 28-language GenAI launches for <strong>Google Forms</strong> serving <strong>4.5M+ monthly responders</strong>.
               </p>
 
               <figure class="mobile-scene-stage" aria-hidden="true">
-                <img src="assets/images/scenes/hero-3d.webp" alt="" width="1344" height="756">
+                <img src="assets/images/scenes/hero-3d.webp?v=10" alt="" width="1344" height="756">
               </figure>
             </div>
 
             <div class="hero-actions">
-              <a id="cta-story" class="btn btn-primary" href="#experience">Start the 3D Story ↓</a>
+              <a id="cta-story" class="btn btn-primary" href="#experience">Explore Career Map ↓</a>
               <a
                 id="cta-resume"
                 class="btn btn-secondary"
@@ -203,168 +194,286 @@
       </section>
 
       <!-- ================================================================
-           CHAPTER 02 · WORK EXPERIENCE (INTERACTIVE CAREER MAP)
+           CHAPTER 02 · WORK EXPERIENCE (REVOLVING GOOGLE ECOSYSTEM BACKDROP + WAVY CAREER MAP)
            ================================================================ -->
-      <section class="section" id="experience" aria-labelledby="experience-title">
+      <section class="section exp-section" id="experience" aria-labelledby="experience-title">
         <div class="container">
-          <div class="story-col-wide reveal">
-            <p class="eyebrow">CHAPTER 02 · CAREER MAP</p>
-            <h2 class="section-title" id="experience-title">Engineering at <em>Google scale.</em></h2>
-            <div class="mobile-lead-row">
-              <p class="section-lead">
-                Follow the progression from STEP Intern to Full-Time Software Engineer at Google—click any milestone block on the map to expand full technical details.
-              </p>
+          <div class="exp-section-shell reveal">
+            <!-- Borderless Transparent Revolving Google G + Forms / Docs / Google TV Fitted in Top-Right Empty Space -->
+            <div class="exp-google-backdrop" aria-hidden="true">
+              <div class="google-bg-orbit-ring google-bg-orbit-outer"></div>
+              <div class="google-bg-orbit-ring google-bg-orbit-inner"></div>
 
-              <figure class="mobile-scene-stage" aria-hidden="true">
-                <img src="assets/images/scenes/experience-3d.webp" alt="" width="1344" height="756">
-              </figure>
+              <div class="google-bg-center-g">
+                <svg viewBox="0 0 48 48" width="72" height="72">
+                  <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+                  <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+                  <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+                  <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+                </svg>
+              </div>
+
+              <div class="google-bg-orbit-track">
+                <span class="orbit-satellite sat-forms">
+                  <span class="orbit-satellite-upright">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <path d="M14.5 2H6.5A1.5 1.5 0 0 0 5 3.5v17A1.5 1.5 0 0 0 6.5 22h11a1.5 1.5 0 0 0 1.5-1.5V6.5L14.5 2Z" fill="#7248B9"/>
+                      <path d="M14.5 2v4.5H19L14.5 2Z" fill="#A78BFA"/>
+                      <circle cx="9" cy="11.5" r="1.1" fill="#fff"/><rect x="11.5" y="10.7" width="4.5" height="1.5" rx="0.7" fill="#fff"/>
+                      <circle cx="9" cy="15.3" r="1.1" fill="#fff"/><rect x="11.5" y="14.5" width="4.5" height="1.5" rx="0.7" fill="#fff"/>
+                    </svg>
+                    <em>Forms</em>
+                  </span>
+                </span>
+
+                <span class="orbit-satellite sat-docs">
+                  <span class="orbit-satellite-upright">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <path d="M14.5 2H6.5A1.5 1.5 0 0 0 5 3.5v17A1.5 1.5 0 0 0 6.5 22h11a1.5 1.5 0 0 0 1.5-1.5V6.5L14.5 2Z" fill="#4285F4"/>
+                      <path d="M14.5 2v4.5H19L14.5 2Z" fill="#93C5FD"/>
+                      <rect x="8.2" y="11" width="7.6" height="1.5" rx="0.75" fill="#fff"/>
+                      <rect x="8.2" y="14.5" width="5.5" height="1.5" rx="0.75" fill="#fff"/>
+                    </svg>
+                    <em>Docs</em>
+                  </span>
+                </span>
+
+                <span class="orbit-satellite sat-tv">
+                  <span class="orbit-satellite-upright">
+                    <svg viewBox="0 0 28 24" fill="none">
+                      <path d="M5 4h11v3H6.5A1.5 1.5 0 0 0 5 8.5V11H2V7a3 3 0 0 1 3-3Z" fill="#4285F4"/>
+                      <path d="M16 4h7a3 3 0 0 1 3 3v8h-3V8.5A1.5 1.5 0 0 0 21.5 7H16V4Z" fill="#EA4335"/>
+                      <path d="M26 15v2a3 3 0 0 1-3 3H12v-3h9.5a1.5 1.5 0 0 0 1.5-1.5V15h3Z" fill="#FBBC05"/>
+                      <path d="M2 11h3v4.5A1.5 1.5 0 0 0 6.5 17H12v3H5a3 3 0 0 1-3-3v-6Z" fill="#34A853"/>
+                    </svg>
+                    <em>Google TV</em>
+                  </span>
+                </span>
+              </div>
             </div>
 
-            <!-- Connected Vertical Career Map (All 3 Closed by Default) -->
-            <div class="career-map" role="list" aria-label="Google career progression map">
-              <!-- Milestone 01: SWE Google Forms -->
-              <article class="career-node" data-career-node="0" role="listitem">
-                <span class="career-pin" aria-hidden="true"></span>
-                <button
-                  class="glass-panel career-trigger"
-                  type="button"
-                  aria-expanded="false"
-                  aria-controls="career-detail-0"
-                  data-career-trigger="0"
-                >
-                  <span class="career-trigger-left">
-                    <img class="exp-tab-logo" src="assets/images/google-logo.png" alt="Google" width="26" height="26">
-                    <span>
-                      <span class="career-step-code">01 · CURRENT ROLE · BENGALURU</span>
-                      <strong class="career-title">Software Engineer — Google Forms</strong>
-                      <span class="career-sub">Aug 2023 — Present · Full-Time · Full-Stack &amp; GenAI</span>
-                    </span>
-                  </span>
-                  <span class="career-expand-pill" aria-hidden="true">
-                    <svg class="icon-expand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
-                    <svg class="icon-collapse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 14 10 14 10 20"></polyline><polyline points="20 10 14 10 14 4"></polyline><line x1="14" y1="10" x2="21" y2="3"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
-                    <span class="expand-label">Expand</span>
-                    <span class="collapse-label">Close</span>
-                  </span>
-                </button>
+            <div class="exp-header-simple">
+              <p class="eyebrow">
+                <span class="google-dots" aria-hidden="true">
+                  <i style="background: #4285F4"></i>
+                  <i style="background: #EA4335"></i>
+                  <i style="background: #FBBC05"></i>
+                  <i style="background: #34A853"></i>
+                </span>
+                CHAPTER 02 · CAREER MAP
+              </p>
+              <h2 class="section-title" id="experience-title">Engineering at <em>Google scale.</em></h2>
+              <p class="section-lead">
+                From STEP Intern to Full-Time Software Engineer across Google Workspace and TV platforms—expand any milestone along the roadmap for full technical details.
+              </p>
+            </div>
 
-                <div id="career-detail-0" class="glass-panel career-detail" hidden>
-                  <ul class="exp-bullets">
-                    <li>
-                      <span class="bullet-tag">Core Product</span>
-                      Engineered full-stack <strong>Rating Question</strong> across creator/responder UIs and Java backend REST APIs, serving <span class="bullet-metric">4.5M+ monthly responders (8.7% creator adoption)</span>, ahead of three legacy question types.
-                    </li>
-                    <li>
-                      <span class="bullet-tag">Global GenAI</span>
-                      Led the <span class="bullet-metric">28-language rollout</span> of <strong>AI Text Response Summary</strong>, driving <span class="bullet-metric">+50% visibility (1.1M+ MAU)</span>, <span class="bullet-metric">2× engagement</span>, and <span class="bullet-metric">+140% downstream AI tool adoption</span>.
-                    </li>
-                    <li>
-                      <span class="bullet-tag">Analytics &amp; Lifecycle</span>
-                      Built interactive data visualizations for <strong>AI Actionable Insights</strong> and shipped <strong>Scheduled Form Closing</strong> backend workflows to automate end-to-end form lifecycles.
-                    </li>
-                    <li>
-                      <span class="bullet-tag">GenAI Quality &amp; Agents</span>
-                      Architected an automated <strong>Quality Regression Testing framework</strong> covering <span class="bullet-metric">4 major GenAI features</span> across CI/CD pipelines, and deployed a <strong>custom AI agent</strong> to automate team bug classification and routing.
-                    </li>
-                  </ul>
-                  <div class="chip-row">
-                    <span class="chip chip-cyan">Full-Stack</span>
-                    <span class="chip">Java REST APIs</span>
-                    <span class="chip chip-gold">GenAI Rollouts</span>
-                    <span class="chip">AI Agents</span>
-                    <span class="chip">CI/CD Regression</span>
+            <!-- Full-Width Wavy Career Roadmap Floating Over the Revolving Transparent Google Ecosystem -->
+            <div class="career-map career-map-wavy" role="list" aria-label="Google career roadmap">
+              <svg class="career-wave-svg" viewBox="0 0 112 600" preserveAspectRatio="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="googleWaveGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#8b5cf6"/>
+                    <stop offset="48%" stop-color="#4285F4"/>
+                    <stop offset="78%" stop-color="#FBBC05"/>
+                    <stop offset="100%" stop-color="#34A853"/>
+                  </linearGradient>
+                </defs>
+                <path d="M 40 42 C 40 145, 86 190, 86 300 C 86 410, 40 455, 40 558" fill="none" stroke="rgba(148,163,184,0.12)" stroke-width="14" stroke-linecap="round"/>
+                <path d="M 40 42 C 40 145, 86 190, 86 300 C 86 410, 40 455, 40 558" fill="none" stroke="url(#googleWaveGrad)" stroke-width="2.2" stroke-opacity="0.55" stroke-dasharray="6 8" stroke-linecap="round"/>
+              </svg>
+
+              <!-- Milestone 2023–Now: SWE Google Forms -->
+              <article class="career-node career-node-left" data-career-node="0" role="listitem">
+                <span class="career-year-pin pin-forms" aria-hidden="true">2023–Now</span>
+                <div class="career-card-wrap">
+                  <button
+                    class="glass-panel career-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="career-detail-0"
+                    data-career-trigger="0"
+                  >
+                    <span class="career-trigger-left">
+                      <span class="product-logo-badge badge-forms" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none">
+                          <path d="M14.5 2H6.5A1.5 1.5 0 0 0 5 3.5v17A1.5 1.5 0 0 0 6.5 22h11a1.5 1.5 0 0 0 1.5-1.5V6.5L14.5 2Z" fill="#7248B9"/>
+                          <path d="M14.5 2v4.5H19L14.5 2Z" fill="#A78BFA"/>
+                          <circle cx="9" cy="11" r="1.05" fill="#fff"/>
+                          <rect x="11.4" y="10.2" width="4.8" height="1.6" rx="0.8" fill="#fff"/>
+                          <circle cx="9" cy="14.4" r="1.05" fill="#fff"/>
+                          <rect x="11.4" y="13.6" width="4.8" height="1.6" rx="0.8" fill="#fff"/>
+                          <circle cx="9" cy="17.8" r="1.05" fill="#fff"/>
+                          <rect x="11.4" y="17" width="3.4" height="1.6" rx="0.8" fill="#fff"/>
+                        </svg>
+                      </span>
+                      <span class="career-trigger-copy">
+                        <span class="career-step-code">FULL-TIME · GOOGLE BENGALURU · AUG 2023 – PRESENT</span>
+                        <strong class="career-title">Software Engineer — Google Forms</strong>
+                        <span class="career-oneliner">Built full-stack Rating Question (4.5M+ monthly responders), 28-language GenAI summaries, and CI/CD quality agents.</span>
+                        <span class="career-mini-chips">
+                          <span class="chip chip-cyan">Java REST APIs</span>
+                          <span class="chip">Full-Stack</span>
+                          <span class="chip chip-gold">GenAI · 28 Lang</span>
+                          <span class="chip">AI Agents</span>
+                        </span>
+                      </span>
+                    </span>
+                    <span class="career-expand-pill" aria-hidden="true">
+                      <svg class="icon-expand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
+                      <svg class="icon-collapse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 14 10 14 10 20"></polyline><polyline points="20 10 14 10 14 4"></polyline><line x1="14" y1="10" x2="21" y2="3"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
+                      <span class="expand-label">Expand</span>
+                      <span class="collapse-label">Close</span>
+                    </span>
+                  </button>
+
+                  <div id="career-detail-0" class="glass-panel career-detail" hidden>
+                    <div class="exec-metric-strip">
+                      <div>
+                        <strong>4.5M+</strong>
+                        <span>Monthly Responders</span>
+                      </div>
+                      <div>
+                        <strong>28 Lang</strong>
+                        <span>Global GenAI Rollout</span>
+                      </div>
+                      <div>
+                        <strong>1.1M+</strong>
+                        <span>AI Summary MAU</span>
+                      </div>
+                      <div>
+                        <strong>+140%</strong>
+                        <span>Downstream AI Adoption</span>
+                      </div>
+                    </div>
+                    <ul class="exp-bullets">
+                      <li>
+                        <span class="bullet-tag">Core Product</span>
+                        Engineered full-stack <strong>Rating Question</strong> across creator/responder UIs and Java backend REST APIs, serving <span class="bullet-metric">4.5M+ monthly responders (8.7% creator adoption)</span>, ahead of three legacy question types.
+                      </li>
+                      <li>
+                        <span class="bullet-tag">Global GenAI</span>
+                        Led the <span class="bullet-metric">28-language rollout</span> of <strong>AI Text Response Summary</strong>, driving <span class="bullet-metric">+50% visibility (1.1M+ MAU)</span>, <span class="bullet-metric">2× engagement</span>, and <span class="bullet-metric">+140% downstream AI tool adoption</span>.
+                      </li>
+                      <li>
+                        <span class="bullet-tag">Analytics &amp; Lifecycle</span>
+                        Built interactive data visualizations for <strong>AI Actionable Insights</strong> and shipped <strong>Scheduled Form Closing</strong> backend workflows to automate end-to-end form lifecycles.
+                      </li>
+                      <li>
+                        <span class="bullet-tag">GenAI Quality &amp; Agents</span>
+                        Architected an automated <strong>Quality Regression Testing framework</strong> covering <span class="bullet-metric">4 major GenAI features</span> across CI/CD pipelines, and deployed a <strong>custom AI agent</strong> to automate team bug classification and routing.
+                      </li>
+                    </ul>
                   </div>
                 </div>
               </article>
 
-              <!-- Milestone 02: SWE Intern Google Docs -->
-              <article class="career-node" data-career-node="1" role="listitem">
-                <span class="career-pin" aria-hidden="true"></span>
-                <button
-                  class="glass-panel career-trigger"
-                  type="button"
-                  aria-expanded="false"
-                  aria-controls="career-detail-1"
-                  data-career-trigger="1"
-                >
-                  <span class="career-trigger-left">
-                    <img class="exp-tab-logo" src="assets/images/google-logo.png" alt="Google" width="26" height="26">
-                    <span>
-                      <span class="career-step-code">02 · PRE-PLACEMENT OFFER (PPO)</span>
-                      <strong class="career-title">Software Engineering Intern — Google Docs</strong>
-                      <span class="career-sub">May — Jul 2022 · Workspace Security &amp; Backend</span>
+              <!-- Milestone 2022: SWE Intern Google Docs -->
+              <article class="career-node career-node-wave-mid" data-career-node="1" role="listitem">
+                <span class="career-year-pin pin-docs" aria-hidden="true">2022</span>
+                <div class="career-card-wrap">
+                  <button
+                    class="glass-panel career-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="career-detail-1"
+                    data-career-trigger="1"
+                  >
+                    <span class="career-trigger-left">
+                      <span class="product-logo-badge badge-docs" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none">
+                          <path d="M14.5 2H6.5A1.5 1.5 0 0 0 5 3.5v17A1.5 1.5 0 0 0 6.5 22h11a1.5 1.5 0 0 0 1.5-1.5V6.5L14.5 2Z" fill="#4285F4"/>
+                          <path d="M14.5 2v4.5H19L14.5 2Z" fill="#93C5FD"/>
+                          <rect x="8.2" y="10.5" width="7.6" height="1.5" rx="0.75" fill="#fff"/>
+                          <rect x="8.2" y="13.8" width="7.6" height="1.5" rx="0.75" fill="#fff"/>
+                          <rect x="8.2" y="17.1" width="5" height="1.5" rx="0.75" fill="#fff"/>
+                        </svg>
+                      </span>
+                      <span class="career-trigger-copy">
+                        <span class="career-step-code">PRE-PLACEMENT OFFER (PPO) · MAY – JUL 2022</span>
+                        <strong class="career-title">Software Engineering Intern — Google Docs</strong>
+                        <span class="career-oneliner">Engineered Make a Copy &amp; encrypted version history duplication for Client-Side Encrypted (CSE) Google Docs.</span>
+                        <span class="career-mini-chips">
+                          <span class="chip chip-cyan">Client-Side Encryption</span>
+                          <span class="chip">Workspace Backend</span>
+                          <span class="chip chip-gold">Full-Time PPO</span>
+                        </span>
+                      </span>
                     </span>
-                  </span>
-                  <span class="career-expand-pill" aria-hidden="true">
-                    <svg class="icon-expand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
-                    <svg class="icon-collapse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 14 10 14 10 20"></polyline><polyline points="20 10 14 10 14 4"></polyline><line x1="14" y1="10" x2="21" y2="3"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
-                    <span class="expand-label">Expand</span>
-                    <span class="collapse-label">Close</span>
-                  </span>
-                </button>
+                    <span class="career-expand-pill" aria-hidden="true">
+                      <svg class="icon-expand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
+                      <svg class="icon-collapse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 14 10 14 10 20"></polyline><polyline points="20 10 14 10 14 4"></polyline><line x1="14" y1="10" x2="21" y2="3"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
+                      <span class="expand-label">Expand</span>
+                      <span class="collapse-label">Close</span>
+                    </span>
+                  </button>
 
-                <div id="career-detail-1" class="glass-panel career-detail" hidden>
-                  <ul class="exp-bullets">
-                    <li>
-                      <span class="bullet-tag">Client-Side Encryption</span>
-                      Engineered the <strong>Make a Copy</strong> workflow and encrypted version history duplication for <strong>Client-Side Encrypted (CSE) Google Docs</strong> across Workspace backend services.
-                    </li>
-                    <li>
-                      <span class="bullet-tag">Impact &amp; Offer</span>
-                      Reached full feature parity with standard Google Docs under strict global enterprise privacy standards, earning a <span class="bullet-metric">full-time Pre-Placement Offer (PPO)</span>.
-                    </li>
-                  </ul>
-                  <div class="chip-row">
-                    <span class="chip chip-cyan">Client-Side Encryption</span>
-                    <span class="chip">Workspace Backend</span>
-                    <span class="chip">JavaScript</span>
-                    <span class="chip chip-gold">Full-Time PPO</span>
+                  <div id="career-detail-1" class="glass-panel career-detail" hidden>
+                    <ul class="exp-bullets">
+                      <li>
+                        <span class="bullet-tag">Client-Side Encryption</span>
+                        Engineered the <strong>Make a Copy</strong> workflow and encrypted version history duplication for <strong>Client-Side Encrypted (CSE) Google Docs</strong> across Workspace backend services.
+                      </li>
+                      <li>
+                        <span class="bullet-tag">Impact &amp; Offer</span>
+                        Reached full feature parity with standard Google Docs under strict global enterprise privacy standards, earning a <span class="bullet-metric">full-time Pre-Placement Offer (PPO)</span>.
+                      </li>
+                    </ul>
                   </div>
                 </div>
               </article>
 
-              <!-- Milestone 03: STEP Intern Android TV -->
-              <article class="career-node" data-career-node="2" role="listitem">
-                <span class="career-pin" aria-hidden="true"></span>
-                <button
-                  class="glass-panel career-trigger"
-                  type="button"
-                  aria-expanded="false"
-                  aria-controls="career-detail-2"
-                  data-career-trigger="2"
-                >
-                  <span class="career-trigger-left">
-                    <img class="exp-tab-logo" src="assets/images/google-logo.png" alt="Google" width="26" height="26">
-                    <span>
-                      <span class="career-step-code">03 · RETURN INTERNSHIP OFFER</span>
-                      <strong class="career-title">STEP Intern — Android TV (Platforms &amp; Ecosystems)</strong>
-                      <span class="career-sub">May — Jul 2021 · Java · Flutter · Spanner</span>
+              <!-- Milestone 2021: STEP Intern Android TV (Google TV Logo) -->
+              <article class="career-node career-node-left" data-career-node="2" role="listitem">
+                <span class="career-year-pin pin-tv" aria-hidden="true">2021</span>
+                <div class="career-card-wrap">
+                  <button
+                    class="glass-panel career-trigger"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="career-detail-2"
+                    data-career-trigger="2"
+                  >
+                    <span class="career-trigger-left">
+                      <span class="product-logo-badge badge-gtv" aria-hidden="true">
+                        <svg viewBox="0 0 28 24" fill="none">
+                          <path d="M5 4h11v3H6.5A1.5 1.5 0 0 0 5 8.5V11H2V7a3 3 0 0 1 3-3Z" fill="#4285F4"/>
+                          <path d="M16 4h7a3 3 0 0 1 3 3v8h-3V8.5A1.5 1.5 0 0 0 21.5 7H16V4Z" fill="#EA4335"/>
+                          <path d="M26 15v2a3 3 0 0 1-3 3H12v-3h9.5a1.5 1.5 0 0 0 1.5-1.5V15h3Z" fill="#FBBC05"/>
+                          <path d="M2 11h3v4.5A1.5 1.5 0 0 0 6.5 17H12v3H5a3 3 0 0 1-3-3v-6Z" fill="#34A853"/>
+                        </svg>
+                      </span>
+                      <span class="career-trigger-copy">
+                        <span class="career-step-code">RETURN INTERNSHIP OFFER · MAY – JUL 2021</span>
+                        <strong class="career-title">STEP Intern — Android TV (Platforms &amp; Ecosystems)</strong>
+                        <span class="career-oneliner">Built an OEM customization portal (Java, Flutter, Spanner) with automated XML schema validation &amp; offline diagnostics.</span>
+                        <span class="career-mini-chips">
+                          <span class="chip chip-cyan">Java</span>
+                          <span class="chip">Flutter</span>
+                          <span class="chip">Spanner</span>
+                          <span class="chip">XML Diagnostics</span>
+                        </span>
+                      </span>
                     </span>
-                  </span>
-                  <span class="career-expand-pill" aria-hidden="true">
-                    <svg class="icon-expand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
-                    <svg class="icon-collapse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 14 10 14 10 20"></polyline><polyline points="20 10 14 10 14 4"></polyline><line x1="14" y1="10" x2="21" y2="3"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
-                    <span class="expand-label">Expand</span>
-                    <span class="collapse-label">Close</span>
-                  </span>
-                </button>
+                    <span class="career-expand-pill" aria-hidden="true">
+                      <svg class="icon-expand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
+                      <svg class="icon-collapse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 14 10 14 10 20"></polyline><polyline points="20 10 14 10 14 4"></polyline><line x1="14" y1="10" x2="21" y2="3"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
+                      <span class="expand-label">Expand</span>
+                      <span class="collapse-label">Close</span>
+                    </span>
+                  </button>
 
-                <div id="career-detail-2" class="glass-panel career-detail" hidden>
-                  <ul class="exp-bullets">
-                    <li>
-                      <span class="bullet-tag">Full-Stack Portal</span>
-                      Built an <strong>OEM customization portal</strong> for Android TV hardware partners using <strong>Java, Flutter, and Spanner</strong>.
-                    </li>
-                    <li>
-                      <span class="bullet-tag">Diagnostics &amp; Offer</span>
-                      Built automated <strong>XML schema validation</strong> and offline diagnostic tools surfacing malformed configs pre-submission—speeding up partner debugging and earning a <span class="bullet-metric">return internship offer</span>.
-                    </li>
-                  </ul>
-                  <div class="chip-row">
-                    <span class="chip chip-cyan">Java</span>
-                    <span class="chip">Flutter</span>
-                    <span class="chip">Spanner</span>
-                    <span class="chip">XML Schema Validation</span>
+                  <div id="career-detail-2" class="glass-panel career-detail" hidden>
+                    <ul class="exp-bullets">
+                      <li>
+                        <span class="bullet-tag">Full-Stack Portal</span>
+                        Built an <strong>OEM customization portal</strong> for Android TV hardware partners using <strong>Java, Flutter, and Spanner</strong>.
+                      </li>
+                      <li>
+                        <span class="bullet-tag">Diagnostics &amp; Offer</span>
+                        Built automated <strong>XML schema validation</strong> and offline diagnostic tools surfacing malformed configs pre-submission—speeding up partner debugging and earning a <span class="bullet-metric">return internship offer</span>.
+                      </li>
+                    </ul>
                   </div>
                 </div>
               </article>
@@ -374,178 +483,157 @@
       </section>
 
       <!-- ================================================================
-           CHAPTER 03 · PROJECTS (COMPACT CARDS + FULL DETAILS MODAL)
+           CHAPTER 03 · SELECTED PROJECTS (STUDIO 4-MONITOR SETUP + HEAD-TRACKING CODER)
            ================================================================ -->
-      <section class="section" id="projects" aria-labelledby="projects-title">
-        <div class="container">
-          <div class="story-col-wide reveal">
-            <p class="eyebrow">CHAPTER 03 · SELECTED PROJECTS</p>
-            <h2 class="section-title" id="projects-title">Built from <em>idea to launch.</em></h2>
-            <div class="mobile-lead-row">
-              <p class="section-lead">
-                Click any project card to open its full preview &amp; architecture details, or jump straight to the source repository.
-              </p>
+      <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="projects-runway" id="projects-runway">
+          <div class="projects-sticky-stage">
+            <div class="container">
+              <div class="projects-header-center reveal">
+                <p class="eyebrow">CHAPTER 03 · SELECTED PROJECTS</p>
+                <h2 class="section-title" id="projects-title">Built from <em>idea to launch.</em></h2>
+                <p class="section-lead">
+                  Each studio display runs a shipped project—move your cursor across the 4 monitors, scroll or switch below to browse all 8 builds, and click <strong>More details</strong> to zoom in.
+                </p>
 
-              <figure class="mobile-scene-stage" aria-hidden="true">
-                <img src="assets/images/scenes/projects-3d.webp" alt="" width="1344" height="756">
-              </figure>
-            </div>
+                <div class="projects-toolbar">
+                  <div class="monitor-bank-bar" id="monitor-bank-bar" role="tablist" aria-label="Switch project set">
+                    <button class="bank-btn is-active" type="button" data-bank="0" role="tab" aria-selected="true">Projects 01–04</button>
+                    <button class="bank-btn" type="button" data-bank="1" role="tab" aria-selected="false">Projects 05–08</button>
+                  </div>
+                </div>
+              </div>
 
-            <div class="filter-bar" role="tablist" aria-label="Filter projects">
-              <button class="filter-btn is-active" type="button" data-filter="all" role="tab" aria-selected="true">All (8)</button>
-              <button class="filter-btn" type="button" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack</button>
-              <button class="filter-btn" type="button" data-filter="opensource" role="tab" aria-selected="false">Open Source</button>
-              <button class="filter-btn" type="button" data-filter="campus" role="tab" aria-selected="false">Campus &amp; Hardware</button>
-            </div>
+              <!-- Unified Wide 3D Desk + Center Quad-Monitor VESA Stand + 4 Live Studio Displays + Head-Tracking Coder -->
+              <div class="workstation-stage reveal" id="workstation-stage">
+                <!-- Layer 1: Wide Matte Studio Desk + Center Quad-Monitor VESA Stand + 15% Smaller Stationary Body/Hands/Keyboard -->
+                <img class="quad-rig-layer quad-rig-img" src="assets/images/scenes/projects-quad-rig.webp?v=7" alt="" width="1280" height="720" aria-hidden="true">
 
-            <div class="project-grid" id="project-grid">
-              <article class="glass-panel project-card" data-category="fullstack" data-project-id="girlscript">
-                <div class="project-card-top">
-                  <span class="project-kicker-tag">GirlScript Foundation · 5,000+ Students</span>
-                </div>
-                <h3>Education Outreach Platform</h3>
-                <p class="project-oneliner">Responsive learning hub and custom CMS for courses, events, and partner onboarding.</p>
-                <div class="project-foot">
-                  <div class="chip-row">
-                    <span class="chip chip-cyan">JavaScript</span>
-                    <span class="chip">jQuery</span>
-                    <span class="chip">Bootstrap</span>
-                  </div>
-                  <div class="project-card-actions">
-                    <button class="project-details-btn" type="button" data-open-project="girlscript">Full Details</button>
-                    <a class="project-gh-btn" href="https://github.com/Nikitha2309/Girl-Script-Education-Outreach-Website" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-                  </div>
-                </div>
-              </article>
+                <!-- Layer 2: 4 Live Physical Studio Displays Bolted Directly Onto the 4 VESA Mount Plates -->
+                <div class="monitors-rig" id="monitors-rig">
+                  <!-- Monitor Slot 0 (Top-Left Curved Studio Display) -->
+                  <article class="monitor-unit monitor-tl monitor-left" data-monitor-slot="0" tabindex="0">
+                    <div class="monitor-bezel">
+                      <div class="monitor-lcd">
+                        <div class="monitor-screen-inner">
+                          <div class="monitor-screen-copy">
+                            <div class="monitor-meta-row">
+                              <span class="mon-id" data-mon-kicker></span>
+                              <span class="mon-slot-tag">MON 01</span>
+                            </div>
+                            <h3 data-mon-title></h3>
+                            <p class="monitor-oneliner" data-mon-desc></p>
+                            <div class="chip-row" data-mon-chips></div>
+                            <div class="monitor-actions">
+                              <button class="btn btn-primary btn-sm mon-details-btn" type="button" data-mon-open>More details</button>
+                              <a class="btn btn-secondary btn-sm mon-link-btn" href="#" target="_blank" rel="noopener noreferrer" data-mon-link>GitHub ↗</a>
+                            </div>
+                          </div>
+                          <div class="monitor-screen-preview" data-mon-preview-wrap>
+                            <img data-mon-thumb src="assets/images/projects/girlscript-outreach-thumb.webp" alt="" width="480" height="270">
+                          </div>
+                        </div>
+                      </div>
+                      <div class="monitor-chin" aria-hidden="true">
+                        <span class="monitor-chin-dots"><i></i><i></i><i class="led-on"></i></span>
+                      </div>
+                    </div>
+                  </article>
 
-              <article class="glass-panel project-card" data-category="fullstack" data-project-id="naata">
-                <div class="project-card-top">
-                  <span class="project-kicker-tag">Naata Connection · Geolocation</span>
-                </div>
-                <h3>Enterprise Management Suite</h3>
-                <p class="project-oneliner">Full-stack mobile app &amp; admin dashboard with attendance and live geolocation tracking.</p>
-                <div class="project-foot">
-                  <div class="chip-row">
-                    <span class="chip chip-cyan">React.js</span>
-                    <span class="chip">Node.js</span>
-                    <span class="chip">MongoDB</span>
-                  </div>
-                  <div class="project-card-actions">
-                    <button class="project-details-btn" type="button" data-open-project="naata">Full Details</button>
-                    <a class="project-gh-btn" href="https://github.com/naataconnection/web-app-backend" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-                  </div>
-                </div>
-              </article>
+                  <!-- Monitor Slot 1 (Top-Right Curved Studio Display) -->
+                  <article class="monitor-unit monitor-tr monitor-right" data-monitor-slot="1" tabindex="0">
+                    <div class="monitor-bezel">
+                      <div class="monitor-lcd">
+                        <div class="monitor-screen-inner">
+                          <div class="monitor-screen-copy">
+                            <div class="monitor-meta-row">
+                              <span class="mon-id" data-mon-kicker></span>
+                              <span class="mon-slot-tag">MON 02</span>
+                            </div>
+                            <h3 data-mon-title></h3>
+                            <p class="monitor-oneliner" data-mon-desc></p>
+                            <div class="chip-row" data-mon-chips></div>
+                            <div class="monitor-actions">
+                              <button class="btn btn-primary btn-sm mon-details-btn" type="button" data-mon-open>More details</button>
+                              <a class="btn btn-secondary btn-sm mon-link-btn" href="#" target="_blank" rel="noopener noreferrer" data-mon-link>GitHub ↗</a>
+                            </div>
+                          </div>
+                          <div class="monitor-screen-preview" data-mon-preview-wrap>
+                            <img data-mon-thumb src="assets/images/projects/naata.png" alt="" width="480" height="270">
+                          </div>
+                        </div>
+                      </div>
+                      <div class="monitor-chin" aria-hidden="true">
+                        <span class="monitor-chin-dots"><i></i><i></i><i class="led-on"></i></span>
+                      </div>
+                    </div>
+                  </article>
 
-              <article class="glass-panel project-card" data-category="opensource fullstack" data-project-id="openresumes">
-                <div class="project-card-top">
-                  <span class="project-kicker-tag">Open Source · Web Platform</span>
-                </div>
-                <h3>OpenResumes</h3>
-                <p class="project-oneliner">Resume sharing and discovery platform for learning from real-world tech resumes.</p>
-                <div class="project-foot">
-                  <div class="chip-row">
-                    <span class="chip chip-cyan">Python</span>
-                    <span class="chip">Django</span>
-                  </div>
-                  <div class="project-card-actions">
-                    <button class="project-details-btn" type="button" data-open-project="openresumes">Full Details</button>
-                    <a class="project-gh-btn" href="https://github.com/Nikitha2309/OpenResumes" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-                  </div>
-                </div>
-              </article>
+                  <!-- Monitor Slot 2 (Bottom-Left Curved Studio Display) -->
+                  <article class="monitor-unit monitor-bl monitor-left" data-monitor-slot="2" tabindex="0">
+                    <div class="monitor-bezel">
+                      <div class="monitor-lcd">
+                        <div class="monitor-screen-inner">
+                          <div class="monitor-screen-copy">
+                            <div class="monitor-meta-row">
+                              <span class="mon-id" data-mon-kicker></span>
+                              <span class="mon-slot-tag">MON 03</span>
+                            </div>
+                            <h3 data-mon-title></h3>
+                            <p class="monitor-oneliner" data-mon-desc></p>
+                            <div class="chip-row" data-mon-chips></div>
+                            <div class="monitor-actions">
+                              <button class="btn btn-primary btn-sm mon-details-btn" type="button" data-mon-open>More details</button>
+                              <a class="btn btn-secondary btn-sm mon-link-btn" href="#" target="_blank" rel="noopener noreferrer" data-mon-link>GitHub ↗</a>
+                            </div>
+                          </div>
+                          <div class="monitor-screen-preview" data-mon-preview-wrap>
+                            <img data-mon-thumb src="assets/images/projects/open-resumes.jpeg" alt="" width="480" height="270">
+                          </div>
+                        </div>
+                      </div>
+                      <div class="monitor-chin" aria-hidden="true">
+                        <span class="monitor-chin-dots"><i></i><i></i><i class="led-on"></i></span>
+                      </div>
+                    </div>
+                  </article>
 
-              <article class="glass-panel project-card" data-category="fullstack" data-project-id="prep-tracker">
-                <div class="project-card-top">
-                  <span class="project-kicker-tag">EdTech · Developer Hub</span>
+                  <!-- Monitor Slot 3 (Bottom-Right Curved Studio Display) -->
+                  <article class="monitor-unit monitor-br monitor-right" data-monitor-slot="3" tabindex="0">
+                    <div class="monitor-bezel">
+                      <div class="monitor-lcd">
+                        <div class="monitor-screen-inner">
+                          <div class="monitor-screen-copy">
+                            <div class="monitor-meta-row">
+                              <span class="mon-id" data-mon-kicker></span>
+                              <span class="mon-slot-tag">MON 04</span>
+                            </div>
+                            <h3 data-mon-title></h3>
+                            <p class="monitor-oneliner" data-mon-desc></p>
+                            <div class="chip-row" data-mon-chips></div>
+                            <div class="monitor-actions">
+                              <button class="btn btn-primary btn-sm mon-details-btn" type="button" data-mon-open>More details</button>
+                              <a class="btn btn-secondary btn-sm mon-link-btn" href="#" target="_blank" rel="noopener noreferrer" data-mon-link>GitHub ↗</a>
+                            </div>
+                          </div>
+                          <div class="monitor-screen-preview" data-mon-preview-wrap>
+                            <img data-mon-thumb src="assets/images/projects/interview-prep-tracker.png" alt="" width="480" height="270">
+                          </div>
+                        </div>
+                      </div>
+                      <div class="monitor-chin" aria-hidden="true">
+                        <span class="monitor-chin-dots"><i></i><i></i><i class="led-on"></i></span>
+                      </div>
+                    </div>
+                  </article>
                 </div>
-                <h3>Interview Prep Tracker</h3>
-                <p class="project-oneliner">Structured hub for topic-wise coding questions and company interview experiences.</p>
-                <div class="project-foot">
-                  <div class="chip-row">
-                    <span class="chip chip-cyan">Node.js</span>
-                    <span class="chip">Express</span>
-                    <span class="chip">JS</span>
-                  </div>
-                  <div class="project-card-actions">
-                    <button class="project-details-btn" type="button" data-open-project="prep-tracker">Full Details</button>
-                    <a class="project-gh-btn" href="https://github.com/Nikitha2309/Interview-Prep-Tracker-Website" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-                  </div>
-                </div>
-              </article>
 
-              <article class="glass-panel project-card" data-category="campus fullstack" data-project-id="yearbook">
-                <div class="project-card-top">
-                  <span class="project-kicker-tag">IIT Guwahati · Campus Portal</span>
+                <!-- Layer 3: Articulated 4-Quadrant Head Rig (Turns Left/Right & Tilts Up/Down Across All 4 Monitors) -->
+                <div class="quad-head-stage" id="coder-rig" aria-hidden="true">
+                  <img class="quad-rig-layer quad-head-img quad-head-right" id="coder-head-right" src="assets/images/scenes/projects-quad-head.webp?v=7" alt="" width="1280" height="720">
+                  <img class="quad-rig-layer quad-head-img quad-head-left" id="coder-head-left" src="assets/images/scenes/projects-quad-head.webp?v=7" alt="" width="1280" height="720">
                 </div>
-                <h3>IIT Guwahati Year Book</h3>
-                <p class="project-oneliner">Maintained and enhanced the official IITG Year Book portal for campus usability.</p>
-                <div class="project-foot">
-                  <div class="chip-row">
-                    <span class="chip chip-cyan">React</span>
-                    <span class="chip">Web Ops</span>
-                  </div>
-                  <div class="project-card-actions">
-                    <button class="project-details-btn" type="button" data-open-project="yearbook">Full Details</button>
-                    <a class="project-gh-btn" href="https://www.iitg.ac.in/yearbook" target="_blank" rel="noopener noreferrer">Live ↗</a>
-                  </div>
-                </div>
-              </article>
-
-              <article class="glass-panel project-card" data-category="opensource" data-project-id="gssoc">
-                <div class="project-card-top">
-                  <span class="project-kicker-tag">GSSoC ’21 · 36 PRs Merged</span>
-                </div>
-                <h3>GirlScript Summer of Code</h3>
-                <p class="project-oneliner">Authored and merged 36 pull requests across three open-source repositories.</p>
-                <div class="project-foot">
-                  <div class="chip-row">
-                    <span class="chip chip-gold">Open Source</span>
-                    <span class="chip">Git</span>
-                  </div>
-                  <div class="project-card-actions">
-                    <button class="project-details-btn" type="button" data-open-project="gssoc">Full Details</button>
-                    <a class="project-gh-btn" href="https://github.com/Nikitha2309/GSSoC-21" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-                  </div>
-                </div>
-              </article>
-
-              <article class="glass-panel project-card" data-category="campus" data-project-id="parallax">
-                <div class="project-card-top">
-                  <span class="project-kicker-tag">MLSA Workshop · Azure</span>
-                </div>
-                <h3>Parallax Showcase Website</h3>
-                <p class="project-oneliner">Multi-layer parallax scrolling showcase built for a web design &amp; Azure workshop.</p>
-                <div class="project-foot">
-                  <div class="chip-row">
-                    <span class="chip">HTML5</span>
-                    <span class="chip">CSS3</span>
-                  </div>
-                  <div class="project-card-actions">
-                    <button class="project-details-btn" type="button" data-open-project="parallax">Full Details</button>
-                    <a class="project-gh-btn" href="https://nikitha2309.github.io/Parallax-Website/" target="_blank" rel="noopener noreferrer">Live ↗</a>
-                  </div>
-                </div>
-              </article>
-
-              <article class="glass-panel project-card" data-category="campus" data-project-id="maze">
-                <div class="project-card-top">
-                  <span class="project-kicker-tag">Hardware · Embedded</span>
-                </div>
-                <h3>Mobile Maze</h3>
-                <p class="project-oneliner">Bluetooth-controlled Arduino physical maze tilted remotely from a smartphone.</p>
-                <div class="project-foot">
-                  <div class="chip-row">
-                    <span class="chip">Arduino</span>
-                    <span class="chip">C++</span>
-                    <span class="chip">Bluetooth</span>
-                  </div>
-                  <div class="project-card-actions">
-                    <button class="project-details-btn" type="button" data-open-project="maze">Full Details</button>
-                    <a class="project-gh-btn" href="https://github.com/Nikitha2309/Mobile-Maze" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-                  </div>
-                </div>
-              </article>
+              </div>
             </div>
           </div>
         </div>
@@ -571,197 +659,169 @@
               <button class="layer-pill" type="button" role="tab" aria-selected="false" data-layer-select="ai">04 · AI, Testing &amp; Tools</button>
             </div>
 
+            <!-- Main Two-Column Showcase: Interactive 4-Layer Isometric Stack (Left) + Selected Layer Stack Details (Right) -->
             <div class="skills-stage-grid">
-              <!-- LEFT: Main Interactive 4-Layer 3D Isometric Stack -->
+              <!-- LEFT: Main Interactive 4-Layer Isometric Architecture Diagram -->
               <div class="glass-panel iso-stage-card">
                 <div class="iso-stage-bar">
                   <span>INTERACTIVE 4-LAYER STACK</span>
                   <span id="iso-active-readout" style="color: var(--accent);">LAYER 01 MAXIMIZED</span>
                 </div>
 
-                <svg id="skills-iso-svg" class="skills-iso-svg" viewBox="0 0 460 390" fill="none" role="img" aria-label="Interactive 4-layer isometric architecture stack. Click any layer to maximize it and view its stack details.">
-                  <!-- Ambient Orbiting Constellation Nodes -->
-                  <g class="iso-constellation-bg" opacity="0.7">
-                    <line x1="72" y1="88" x2="132" y2="120" stroke="var(--accent)" stroke-opacity="0.35" stroke-width="1"/>
-                    <line x1="388" y1="92" x2="328" y2="124" stroke="var(--gold)" stroke-opacity="0.35" stroke-width="1"/>
-                    <line x1="68" y1="290" x2="134" y2="258" stroke="var(--g-blue)" stroke-opacity="0.35" stroke-width="1"/>
-                    <line x1="392" y1="296" x2="328" y2="264" stroke="var(--emerald)" stroke-opacity="0.35" stroke-width="1"/>
+                <svg id="skills-iso-svg" class="skills-iso-svg" viewBox="0 0 460 390" role="img" aria-label="Interactive 4-layer software engineering architecture stack">
+                  <defs>
+                    <linearGradient id="isoGradCyan" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.34"/>
+                      <stop offset="100%" stop-color="#0891b2" stop-opacity="0.12"/>
+                    </linearGradient>
+                    <linearGradient id="isoGradGold" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#eab308" stop-opacity="0.32"/>
+                      <stop offset="100%" stop-color="#ca8a04" stop-opacity="0.12"/>
+                    </linearGradient>
+                    <linearGradient id="isoGradBlue" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.32"/>
+                      <stop offset="100%" stop-color="#2563eb" stop-opacity="0.12"/>
+                    </linearGradient>
+                    <linearGradient id="isoGradEmerald" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#34d399" stop-opacity="0.32"/>
+                      <stop offset="100%" stop-color="#059669" stop-opacity="0.12"/>
+                    </linearGradient>
+                  </defs>
+
+                  <!-- Subtle Telemetry Connectors -->
+                  <g opacity="0.28" stroke="#64748b" stroke-width="1">
+                    <line x1="230" y1="26" x2="230" y2="364" stroke-dasharray="4 6"/>
+                    <line x1="72" y1="88" x2="146" y2="112"/>
+                    <line x1="388" y1="92" x2="314" y2="112"/>
+                    <line x1="68" y1="290" x2="146" y2="262"/>
+                    <line x1="392" y1="296" x2="314" y2="262"/>
                     <circle cx="72" cy="88" r="3.5" fill="var(--accent)"/>
                     <circle cx="388" cy="92" r="3.5" fill="var(--gold)"/>
                     <circle cx="68" cy="290" r="3.5" fill="var(--g-blue)"/>
                     <circle cx="392" cy="296" r="3.5" fill="var(--emerald)"/>
                   </g>
 
-                  <!-- Central Vertical Telemetry Spine -->
-                  <line x1="230" y1="42" x2="230" y2="352" stroke="var(--accent)" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="4 7"/>
-                  <circle class="iso-signal-orb" cx="230" cy="200" r="4" fill="var(--accent)"/>
+                  <!-- Animated Signal Pulse Climbing Central Spine -->
+                  <circle class="iso-signal-orb" cx="230" cy="340" r="4.2" fill="var(--accent)"/>
                   <circle class="iso-signal-orb iso-signal-orb-2" cx="230" cy="200" r="3.5" fill="var(--gold)"/>
 
-                  <!-- Layer 04 (Bottom): AI, Testing & Tools -->
-                  <g class="iso-slab" data-iso-layer="ai" data-order="3" tabindex="0" role="button" aria-label="Layer 04: AI, Testing and Tools">
-                    <polygon points="230,264 366,306 230,348 94,306" fill="rgba(10, 22, 36, 0.88)" stroke="var(--emerald)" stroke-width="1.8"/>
-                    <polygon points="230,264 366,306 230,348 94,306" fill="var(--emerald)" fill-opacity="0.12"/>
-                    <polygon points="94,306 230,348 230,362 94,320" fill="var(--emerald)" fill-opacity="0.28"/>
-                    <polygon points="366,306 230,348 230,362 366,320" fill="var(--emerald)" fill-opacity="0.46"/>
-                    <text x="230" y="303" text-anchor="middle" fill="#f1f5f9" font-family="var(--font-mono)" font-size="11" font-weight="700">04 · AI, TESTING &amp; TOOLS</text>
-                    <text x="230" y="319" text-anchor="middle" fill="var(--emerald)" font-family="var(--font-mono)" font-size="8.5">GenAI · AI Agents · CI/CD</text>
+                  <!-- LAYER 04 (Bottom) · AI, Testing & Tools -->
+                  <g class="iso-slab" data-iso-layer="ai" data-layer-idx="3" tabindex="0" role="button" aria-label="Select Layer 04: AI, Testing and Tools">
+                    <polygon points="230,264 368,308 230,352 92,308" fill="rgba(10,18,32,0.88)"/>
+                    <polygon points="230,264 368,308 230,352 92,308" fill="url(#isoGradEmerald)" stroke="#34d399" stroke-width="1.6"/>
+                    <polygon points="92,308 230,352 230,362 92,318" fill="rgba(52,211,153,0.22)" stroke="#34d399" stroke-width="0.9"/>
+                    <polygon points="368,308 230,352 230,362 368,318" fill="rgba(52,211,153,0.14)" stroke="#34d399" stroke-width="0.9"/>
+                    <text x="230" y="305" text-anchor="middle" fill="#f1f5f9" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">04 · AI, TESTING &amp; TOOLS</text>
+                    <text x="230" y="321" text-anchor="middle" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="9">GenAI · AI Agents · CI/CD</text>
                   </g>
 
-                  <!-- Layer 03: Databases & Systems -->
-                  <g class="iso-slab" data-iso-layer="systems" data-order="2" tabindex="0" role="button" aria-label="Layer 03: Databases and Systems">
-                    <polygon points="230,194 366,236 230,278 94,236" fill="rgba(10, 22, 36, 0.88)" stroke="var(--g-blue)" stroke-width="1.8"/>
-                    <polygon points="230,194 366,236 230,278 94,236" fill="var(--g-blue)" fill-opacity="0.12"/>
-                    <polygon points="94,236 230,278 230,292 94,250" fill="var(--g-blue)" fill-opacity="0.26"/>
-                    <polygon points="366,236 230,278 230,292 366,250" fill="var(--g-blue)" fill-opacity="0.44"/>
-                    <text x="230" y="233" text-anchor="middle" fill="#f1f5f9" font-family="var(--font-mono)" font-size="11" font-weight="700">03 · DATABASES &amp; SYSTEMS</text>
-                    <text x="230" y="249" text-anchor="middle" fill="var(--g-blue)" font-family="var(--font-mono)" font-size="8.5">Spanner · MongoDB · REST · CSE</text>
+                  <!-- LAYER 03 · Databases & Systems -->
+                  <g class="iso-slab" data-iso-layer="systems" data-layer-idx="2" tabindex="0" role="button" aria-label="Select Layer 03: Databases and Systems">
+                    <polygon points="230,192 368,236 230,280 92,236" fill="rgba(10,18,32,0.88)"/>
+                    <polygon points="230,192 368,236 230,280 92,236" fill="url(#isoGradBlue)" stroke="#60a5fa" stroke-width="1.6"/>
+                    <polygon points="92,236 230,280 230,290 92,246" fill="rgba(96,165,250,0.22)" stroke="#60a5fa" stroke-width="0.9"/>
+                    <polygon points="368,236 230,280 230,290 368,246" fill="rgba(96,165,250,0.14)" stroke="#60a5fa" stroke-width="0.9"/>
+                    <text x="230" y="233" text-anchor="middle" fill="#f1f5f9" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">03 · DATABASES &amp; SYSTEMS</text>
+                    <text x="230" y="249" text-anchor="middle" fill="#93c5fd" font-family="JetBrains Mono, monospace" font-size="9">Spanner · MongoDB · REST · CSE</text>
                   </g>
 
-                  <!-- Layer 02: Frameworks & UI -->
-                  <g class="iso-slab" data-iso-layer="frameworks" data-order="1" tabindex="0" role="button" aria-label="Layer 02: Frameworks and UI">
-                    <polygon points="230,124 366,166 230,208 94,166" fill="rgba(10, 22, 36, 0.88)" stroke="var(--gold)" stroke-width="1.8"/>
-                    <polygon points="230,124 366,166 230,208 94,166" fill="var(--gold)" fill-opacity="0.12"/>
-                    <polygon points="94,166 230,208 230,222 94,180" fill="var(--gold)" fill-opacity="0.26"/>
-                    <polygon points="366,166 230,208 230,222 366,180" fill="var(--gold)" fill-opacity="0.44"/>
-                    <text x="230" y="163" text-anchor="middle" fill="#f1f5f9" font-family="var(--font-mono)" font-size="11" font-weight="700">02 · FRAMEWORKS &amp; UI</text>
-                    <text x="230" y="179" text-anchor="middle" fill="var(--gold)" font-family="var(--font-mono)" font-size="8.5">React · Node · Express · Django · Flutter</text>
+                  <!-- LAYER 02 · Frameworks & UI -->
+                  <g class="iso-slab" data-iso-layer="frameworks" data-layer-idx="1" tabindex="0" role="button" aria-label="Select Layer 02: Frameworks and UI">
+                    <polygon points="230,120 368,164 230,208 92,164" fill="rgba(10,18,32,0.88)"/>
+                    <polygon points="230,120 368,164 230,208 92,164" fill="url(#isoGradGold)" stroke="#eab308" stroke-width="1.6"/>
+                    <polygon points="92,164 230,208 230,218 92,174" fill="rgba(234,179,8,0.24)" stroke="#eab308" stroke-width="0.9"/>
+                    <polygon points="368,164 230,208 230,218 368,174" fill="rgba(234,179,8,0.15)" stroke="#eab308" stroke-width="0.9"/>
+                    <text x="230" y="161" text-anchor="middle" fill="#f1f5f9" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">02 · FRAMEWORKS &amp; UI</text>
+                    <text x="230" y="177" text-anchor="middle" fill="#fde047" font-family="JetBrains Mono, monospace" font-size="9">React · Node · Express · Django · Flutter</text>
                   </g>
 
-                  <!-- Layer 01 (Top): Languages -->
-                  <g class="iso-slab is-selected" data-iso-layer="languages" data-order="0" tabindex="0" role="button" aria-label="Layer 01: Languages">
-                    <polygon points="230,54 366,96 230,138 94,96" fill="rgba(10, 22, 36, 0.9)" stroke="var(--accent)" stroke-width="2"/>
-                    <polygon points="230,54 366,96 230,138 94,96" fill="var(--accent)" fill-opacity="0.14"/>
-                    <polygon points="94,96 230,138 230,152 94,110" fill="var(--accent)" fill-opacity="0.28"/>
-                    <polygon points="366,96 230,138 230,152 366,110" fill="var(--accent)" fill-opacity="0.48"/>
-                    <text x="230" y="93" text-anchor="middle" fill="#f1f5f9" font-family="var(--font-mono)" font-size="11" font-weight="700">01 · LANGUAGES</text>
-                    <text x="230" y="109" text-anchor="middle" fill="var(--accent)" font-family="var(--font-mono)" font-size="8.5">Java · Python · JS · C/C++ · SQL</text>
+                  <!-- LAYER 01 (Top, Default Selected) · Languages -->
+                  <g class="iso-slab is-selected" data-iso-layer="languages" data-layer-idx="0" tabindex="0" role="button" aria-label="Select Layer 01: Languages">
+                    <polygon points="230,48 368,92 230,136 92,92" fill="rgba(10,18,32,0.9)"/>
+                    <polygon points="230,48 368,92 230,136 92,92" fill="url(#isoGradCyan)" stroke="#22d3ee" stroke-width="2"/>
+                    <polygon points="92,92 230,136 230,146 92,102" fill="rgba(34,211,238,0.26)" stroke="#22d3ee" stroke-width="1"/>
+                    <polygon points="368,92 230,136 230,146 368,102" fill="rgba(34,211,238,0.16)" stroke="#22d3ee" stroke-width="1"/>
+                    <text x="230" y="89" text-anchor="middle" fill="#f1f5f9" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">01 · LANGUAGES</text>
+                    <text x="230" y="105" text-anchor="middle" fill="#67e8f9" font-family="JetBrains Mono, monospace" font-size="9">Java · Python · JS · C/C++ · SQL</text>
                   </g>
                 </svg>
 
-                <p class="iso-hint">✦ Click any layer above to maximize it &amp; inspect its full stack details</p>
+                <p class="iso-stage-hint">✦ Click any layer above to maximize it &amp; inspect its full stack details</p>
               </div>
 
-              <!-- RIGHT: Selected Layer Stack & Details Panel -->
+              <!-- RIGHT: Detailed Stack & Impact Panel for the Selected Layer -->
               <div class="glass-panel layer-detail-card" aria-live="polite">
-                <!-- Detail 01: Languages -->
-                <div class="layer-detail-pane" data-layer-panel="languages">
+                <!-- Panel 01: Languages -->
+                <div class="layer-detail-panel is-active" data-layer-panel="languages">
                   <div class="layer-detail-head">
-                    <span class="chip chip-cyan">LAYER 01 · CORE FOUNDATION</span>
-                    <h3>Languages</h3>
-                    <p>Production fluency across strongly typed backend services, interactive frontend engineering, and algorithmic problem solving.</p>
+                    <span class="layer-badge badge-cyan">LAYER 01 · CORE FOUNDATION</span>
+                    <span class="layer-count">7 Technologies</span>
                   </div>
-                  <div class="stack-detail-list">
-                    <div class="stack-item">
-                      <strong>Java</strong>
-                      <span>Primary backend language at Google Forms &amp; Android TV—REST APIs, lifecycle workflows, and scalable Workspace services.</span>
-                    </div>
-                    <div class="stack-item">
-                      <strong>JavaScript · HTML · CSS</strong>
-                      <span>Creator &amp; responder UIs, interactive AI Actionable Insights data visualizations, and responsive full-stack web apps.</span>
-                    </div>
-                    <div class="stack-item">
-                      <strong>Python · C/C++ · SQL</strong>
-                      <span>AI automation/tooling, Django web backends, competitive programming (CodeChef Top 1.5%), and Spanner/relational queries.</span>
-                    </div>
-                  </div>
-                  <div class="chip-row" style="margin-top: 16px;">
-                    <span class="chip chip-cyan">Java</span>
-                    <span class="chip chip-cyan">Python</span>
-                    <span class="chip chip-cyan">JavaScript</span>
-                    <span class="chip">C / C++</span>
-                    <span class="chip">SQL</span>
-                    <span class="chip">HTML5 / CSS3</span>
+                  <h3>Languages</h3>
+                  <p class="layer-summary">
+                    Production backend, full-stack web, and algorithmic foundations powering Google Forms APIs, Android TV portals, and competitive programming.
+                  </p>
+                  <div class="layer-stack-grid">
+                    <div class="stack-item"><strong>Java</strong><span>Production REST APIs, Google Forms backend services &amp; Android TV portal</span></div>
+                    <div class="stack-item"><strong>JavaScript</strong><span>Creator/responder UIs, interactive GenAI visualizations &amp; web apps</span></div>
+                    <div class="stack-item"><strong>Python</strong><span>Django platforms, automation tooling &amp; AI evaluation scripts</span></div>
+                    <div class="stack-item"><strong>C / C++</strong><span>Systems foundations, CodeChef Top 1.5% DSA &amp; Arduino embedded control</span></div>
+                    <div class="stack-item"><strong>SQL</strong><span>Spanner &amp; relational query modeling for high-throughput services</span></div>
+                    <div class="stack-item"><strong>HTML5 &amp; CSS3</strong><span>Accessible, responsive design systems &amp; hardware-accelerated UI</span></div>
                   </div>
                 </div>
 
-                <!-- Detail 02: Frameworks & UI -->
-                <div class="layer-detail-pane" data-layer-panel="frameworks" hidden>
+                <!-- Panel 02: Frameworks & UI -->
+                <div class="layer-detail-panel" data-layer-panel="frameworks" hidden>
                   <div class="layer-detail-head">
-                    <span class="chip chip-gold">LAYER 02 · APPLICATION &amp; UI</span>
-                    <h3>Frameworks &amp; UI</h3>
-                    <p>Building responsive web portals, cross-platform mobile apps, and clean full-stack APIs end-to-end.</p>
+                    <span class="layer-badge badge-gold">LAYER 02 · APPLICATION SURFACE</span>
+                    <span class="layer-count">5 Frameworks</span>
                   </div>
-                  <div class="stack-detail-list">
-                    <div class="stack-item">
-                      <strong>React.js &amp; Flutter</strong>
-                      <span>Shipped full-stack Android TV OEM customization portal (Flutter), IITG Year Book, and enterprise dashboards (React).</span>
-                    </div>
-                    <div class="stack-item">
-                      <strong>Node.js · Express · Django</strong>
-                      <span>Architected RESTful backends for Naata Connection (MERN), Interview Prep Tracker, and OpenResumes (Django).</span>
-                    </div>
-                    <div class="stack-item">
-                      <strong>Product UI Engineering</strong>
-                      <span>Creator/responder flows at Google Forms (Rating Question: 4.5M+ monthly responders) and custom CMS portals (5,000+ students).</span>
-                    </div>
-                  </div>
-                  <div class="chip-row" style="margin-top: 16px;">
-                    <span class="chip chip-gold">React.js</span>
-                    <span class="chip chip-gold">Node.js</span>
-                    <span class="chip">Express</span>
-                    <span class="chip">Django</span>
-                    <span class="chip">Flutter</span>
+                  <h3>Frameworks &amp; UI</h3>
+                  <p class="layer-summary">
+                    Modern frontend, cross-platform, and API frameworks used to deliver responsive consumer experiences and partner dashboards end to end.
+                  </p>
+                  <div class="layer-stack-grid">
+                    <div class="stack-item"><strong>React.js</strong><span>Modular component architecture, admin dashboards &amp; campus web portals</span></div>
+                    <div class="stack-item"><strong>Node.js &amp; Express</strong><span>RESTful backends, auth workflows &amp; geolocation service APIs</span></div>
+                    <div class="stack-item"><strong>Flutter</strong><span>Cross-platform OEM customization UI built for Android TV partners</span></div>
+                    <div class="stack-item"><strong>Django</strong><span>Rapid full-stack backend modeling &amp; community web platforms</span></div>
                   </div>
                 </div>
 
-                <!-- Detail 03: Databases & Systems -->
-                <div class="layer-detail-pane" data-layer-panel="systems" hidden>
+                <!-- Panel 03: Databases & Systems -->
+                <div class="layer-detail-panel" data-layer-panel="systems" hidden>
                   <div class="layer-detail-head">
-                    <span class="chip chip-cyan">LAYER 03 · SCALE &amp; SECURITY</span>
-                    <h3>Databases &amp; Systems</h3>
-                    <p>Designing dependable distributed backend workflows, partner diagnostics, and privacy-critical encryption parity.</p>
+                    <span class="layer-badge badge-blue">LAYER 03 · DISTRIBUTED BACKBONE</span>
+                    <span class="layer-count">5 Domains</span>
                   </div>
-                  <div class="stack-detail-list">
-                    <div class="stack-item">
-                      <strong>Cloud Spanner &amp; MongoDB</strong>
-                      <span>Schema design and partner config persistence for Android TV OEM portal (Spanner) and real-time geolocation tracking (MongoDB).</span>
-                    </div>
-                    <div class="stack-item">
-                      <strong>Client-Side Encryption (CSE)</strong>
-                      <span>Engineered Make a Copy &amp; encrypted version history duplication across Google Docs Workspace backend services.</span>
-                    </div>
-                    <div class="stack-item">
-                      <strong>Distributed Systems &amp; REST APIs</strong>
-                      <span>High-reliability backend APIs powering Scheduled Form Closing lifecycles and global consumer traffic.</span>
-                    </div>
-                  </div>
-                  <div class="chip-row" style="margin-top: 16px;">
-                    <span class="chip chip-cyan">Spanner</span>
-                    <span class="chip">MongoDB</span>
-                    <span class="chip chip-cyan">REST APIs</span>
-                    <span class="chip">Distributed Systems</span>
-                    <span class="chip">Client-Side Encryption</span>
+                  <h3>Databases &amp; Systems</h3>
+                  <p class="layer-summary">
+                    High-scale storage, API design, and zero-trust privacy workflows engineered for billions of Google Workspace and Android TV interactions.
+                  </p>
+                  <div class="layer-stack-grid">
+                    <div class="stack-item"><strong>Google Spanner</strong><span>Globally distributed relational schemas for Android TV OEM configs</span></div>
+                    <div class="stack-item"><strong>REST APIs &amp; Distributed Systems</strong><span>Scalable Java endpoints serving 4.5M+ monthly Google Forms responders</span></div>
+                    <div class="stack-item"><strong>Client-Side Encryption (CSE)</strong><span>Encrypted document copy &amp; version history duplication in Google Docs</span></div>
+                    <div class="stack-item"><strong>MongoDB</strong><span>Document data models for real-time workforce tracking &amp; dashboards</span></div>
                   </div>
                 </div>
 
-                <!-- Detail 04: AI, Testing & Tools -->
-                <div class="layer-detail-pane" data-layer-panel="ai" hidden>
+                <!-- Panel 04: AI, Testing & Tools -->
+                <div class="layer-detail-panel" data-layer-panel="ai" hidden>
                   <div class="layer-detail-head">
-                    <span class="chip chip-gold">LAYER 04 · GENAI &amp; RELIABILITY</span>
-                    <h3>AI, Testing &amp; Tools</h3>
-                    <p>Shipping global GenAI launches with production-grade regression safety nets and autonomous AI developer tooling.</p>
+                    <span class="layer-badge badge-emerald">LAYER 04 · INTELLIGENCE &amp; RELIABILITY</span>
+                    <span class="layer-count">5 Capabilities</span>
                   </div>
-                  <div class="stack-detail-list">
-                    <div class="stack-item">
-                      <strong>Global GenAI Rollouts</strong>
-                      <span>Led the 28-language rollout of AI Text Response Summary (+50% visibility, 1.1M+ MAU, 2× engagement, +140% downstream AI adoption).</span>
-                    </div>
-                    <div class="stack-item">
-                      <strong>Custom AI Agents</strong>
-                      <span>Designed and deployed an AI agent automating team bug classification and routing to streamline incoming issue triage.</span>
-                    </div>
-                    <div class="stack-item">
-                      <strong>Quality Regression &amp; CI/CD</strong>
-                      <span>Architected an automated Quality Regression Testing framework safeguarding 4 major GenAI features across CI/CD pipelines.</span>
-                    </div>
-                  </div>
-                  <div class="chip-row" style="margin-top: 16px;">
-                    <span class="chip chip-gold">GenAI Rollouts</span>
-                    <span class="chip chip-gold">AI Agents</span>
-                    <span class="chip">Unit / Integration / E2E</span>
-                    <span class="chip">Regression Testing</span>
-                    <span class="chip">CI/CD</span>
-                    <span class="chip">Git</span>
+                  <h3>AI, Testing &amp; Tools</h3>
+                  <p class="layer-summary">
+                    Shipping production Generative AI globally across 28 languages while safeguarding quality with automated regression suites and AI triage agents.
+                  </p>
+                  <div class="layer-stack-grid">
+                    <div class="stack-item"><strong>Global GenAI Rollouts</strong><span>28-language launch of AI Text Response Summary (1.1M+ MAU, 2× engage)</span></div>
+                    <div class="stack-item"><strong>Custom AI Agents</strong><span>Automated team bug classification &amp; smart triage routing agent</span></div>
+                    <div class="stack-item"><strong>GenAI Regression Testing</strong><span>Automated quality framework safeguarding 4 major GenAI features</span></div>
+                    <div class="stack-item"><strong>CI/CD &amp; E2E Testing</strong><span>Unit, Integration, E2E pipelines &amp; Git workflows for zero-regression shipping</span></div>
                   </div>
                 </div>
               </div>
@@ -771,64 +831,119 @@
       </section>
 
       <!-- ================================================================
-           CHAPTER 05 · EDUCATION & HONORS (3D GRADUATE & CAMPUS SCENE)
+           CHAPTER 05 · EDUCATION & HONORS (REVOLVING IITG + BRANDED HONORS)
            ================================================================ -->
       <section class="section" id="education" aria-labelledby="education-title">
         <div class="container">
-          <div class="story-col reveal">
-            <p class="eyebrow">CHAPTER 05 · EDUCATION &amp; HONORS</p>
-            <h2 class="section-title" id="education-title">Academic roots &amp; <em>honors.</em></h2>
-            <div class="mobile-lead-row">
-              <p class="section-lead">
-                Engineering foundations at IIT Guwahati paired with national hackathon fellowships and global competitive programming rankings.
-              </p>
-
-              <figure class="mobile-scene-stage" aria-hidden="true">
-                <img class="mobile-scene-edu" src="assets/images/scenes/education-3d.webp" alt="" width="1344" height="756">
-              </figure>
+          <div class="edu-showcase-grid reveal">
+            <!-- Left: Large Slowly Revolving Transparent IITG Crest -->
+            <div class="edu-crest-col">
+              <div class="iitg-orbit-stage">
+                <span class="iitg-ring iitg-ring-outer" aria-hidden="true"></span>
+                <span class="iitg-ring iitg-ring-inner" aria-hidden="true"></span>
+                <img
+                  class="iitg-crest-revolving"
+                  src="assets/images/iitg-logo-dark.png"
+                  alt="Indian Institute of Technology Guwahati Crest"
+                  width="270"
+                  height="270"
+                >
+              </div>
+              <span class="iitg-class-pill">CLASS OF 2023 · GUWAHATI, ASSAM</span>
             </div>
 
-            <article class="glass-panel edu-banner">
-              <img class="iitg-logo" src="assets/images/iitg-logo-dark.png" alt="IIT Guwahati transparent crest" width="72" height="72">
-              <div>
-                <span class="chip chip-cyan">2019 — 2023 · Guwahati, India</span>
-                <h3>Indian Institute of Technology (IIT) Guwahati</h3>
-                <p><strong>B.Tech</strong> in Electronics &amp; Communication Engineering · <strong>Minor</strong> in Computer Science &amp; Engineering</p>
-              </div>
-            </article>
+            <!-- Right: Academic Foundation (Major ECE + Minor CSE) + Branded Honors -->
+            <div class="edu-content-col">
+              <p class="eyebrow">CHAPTER 05 · EDUCATION &amp; HONORS</p>
+              <h2 class="section-title" id="education-title">Indian Institute of Technology <em>Guwahati</em></h2>
 
-            <div class="honors-grid">
-              <article class="glass-panel honor-card">
-                <span class="honor-kicker">01 · FELLOWSHIP (2021)</span>
-                <h4>Uber She++ Scholar</h4>
-                <p>Top 75 women engineering candidates in India, selected via a national coding hackathon.</p>
+              <!-- Executive Academic Card (Strictly Major in ECE + Minor in CSE) -->
+              <article class="glass-panel edu-exec-card">
+                <div class="edu-degree-grid">
+                  <div class="edu-degree-subcard">
+                    <span class="edu-sub-kicker">MAJOR · 2019–2023</span>
+                    <h3>Major in ECE</h3>
+                    <p>Electronics &amp; Communication Engineering</p>
+                  </div>
+                  <div class="edu-degree-subcard edu-degree-minor">
+                    <span class="edu-sub-kicker">MINOR · CSE</span>
+                    <h3>Minor in CSE</h3>
+                    <p>Computer Science &amp; Engineering</p>
+                  </div>
+                </div>
               </article>
-              <article class="glass-panel honor-card">
-                <span class="honor-kicker">02 · COMPETITIVE CODING (2021)</span>
-                <h4>CodeChef Global Rank 207</h4>
-                <p>Top 1.5% of 14,431 global contestants in the November Challenge (Div 2).</p>
-              </article>
-              <article class="glass-panel honor-card">
-                <span class="honor-kicker">03 · LEADERSHIP (2021)</span>
-                <h4>Microsoft Learn Student Ambassador</h4>
-                <p>Beta Ambassador hosting hands-on technical workshops for students.</p>
-              </article>
-              <article class="glass-panel honor-card">
-                <span class="honor-kicker">04 · SOCIAL IMPACT</span>
-                <h4>IITG NSS Cell Recognition</h4>
-                <p>Felicitated for sustained community and social impact initiatives at IIT Guwahati.</p>
-              </article>
+
+              <!-- 2x2 Branded Honors Grid (Uber, CodeChef, Microsoft, IITG NSS Logos) -->
+              <div class="honors-grid">
+                <article class="glass-panel honor-card">
+                  <span class="honor-brand-badge badge-uber" aria-hidden="true">
+                    <span class="uber-wordmark">Uber</span>
+                  </span>
+                  <div class="honor-copy">
+                    <span class="honor-kicker">FELLOWSHIP · 2021</span>
+                    <h4>Uber She++ Scholar</h4>
+                    <p>Top 75 women engineering candidates in India, selected via a national coding hackathon.</p>
+                  </div>
+                </article>
+
+                <article class="glass-panel honor-card">
+                  <span class="honor-brand-badge badge-codechef" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <path d="M7.5 11.5a3.5 3.5 0 0 1-.4-6.97A4.5 4.5 0 0 1 16.9 4.53a3.5 3.5 0 0 1-.4 6.97H7.5Z" fill="#F8FAFC"/>
+                      <rect x="7" y="12.5" width="10" height="4.2" rx="1.2" fill="#E2E8F0"/>
+                      <path d="M8.5 18.6h7" stroke="#EAB308" stroke-width="1.8" stroke-linecap="round"/>
+                    </svg>
+                  </span>
+                  <div class="honor-copy">
+                    <span class="honor-kicker">COMPETITIVE CODING · 2021</span>
+                    <h4>CodeChef Global Rank 207</h4>
+                    <p>Top 1.5% of 14,431 global contestants in the November Challenge (Div 2).</p>
+                  </div>
+                </article>
+
+                <article class="glass-panel honor-card">
+                  <span class="honor-brand-badge badge-microsoft" aria-hidden="true">
+                    <svg viewBox="0 0 22 22">
+                      <rect x="1" y="1" width="9" height="9" rx="1" fill="#F25022"/>
+                      <rect x="12" y="1" width="9" height="9" rx="1" fill="#7FBA00"/>
+                      <rect x="1" y="12" width="9" height="9" rx="1" fill="#00A4EF"/>
+                      <rect x="12" y="12" width="9" height="9" rx="1" fill="#FFB900"/>
+                    </svg>
+                  </span>
+                  <div class="honor-copy">
+                    <span class="honor-kicker">LEADERSHIP · 2021</span>
+                    <h4>Microsoft Learn Student Ambassador</h4>
+                    <p>Beta Ambassador hosting hands-on technical workshops for students.</p>
+                  </div>
+                </article>
+
+                <article class="glass-panel honor-card">
+                  <span class="honor-brand-badge badge-nss" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <circle cx="12" cy="12" r="8.5" stroke="#60A5FA" stroke-width="1.6"/>
+                      <circle cx="12" cy="12" r="5" stroke="#F87171" stroke-width="1.5"/>
+                      <circle cx="12" cy="12" r="1.8" fill="#FACC15"/>
+                      <path d="M12 3.5v17M3.5 12h17M6 6l12 12M18 6 6 18" stroke="#E2E8F0" stroke-width="1" opacity="0.75"/>
+                    </svg>
+                  </span>
+                  <div class="honor-copy">
+                    <span class="honor-kicker">SOCIAL IMPACT · IITG</span>
+                    <h4>IITG NSS Cell Recognition</h4>
+                    <p>Felicitated for sustained community and social impact initiatives at IIT Guwahati.</p>
+                  </div>
+                </article>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
       <!-- ================================================================
-           CHAPTER 06 · RÉSUMÉ
+           CHAPTER 06 · EXECUTIVE DOSSIER (CENTER-ALIGNED)
            ================================================================ -->
-      <section class="section" id="resume" aria-labelledby="resume-title">
+      <section class="section resume-section" id="resume" aria-labelledby="resume-title">
         <div class="container">
-          <div class="story-col-wide reveal">
+          <div class="resume-centered-col reveal">
             <p class="eyebrow">CHAPTER 06 · EXECUTIVE DOSSIER</p>
             <h2 class="section-title" id="resume-title">Curriculum <em>vitae.</em></h2>
             <p class="section-lead">
@@ -889,19 +1004,19 @@
       </section>
 
       <!-- ================================================================
-           CHAPTER 07 · CONTACT (3D CARTOON COFFEE & WAVING BYE)
+           CHAPTER 07 · CONTACT (75% CONTENT · COMPACT COFFEE CHARACTER)
            ================================================================ -->
       <section class="section contact-section" id="contact" aria-labelledby="contact-title">
         <div class="container">
-          <div class="story-col reveal">
+          <div class="contact-col-wide reveal">
             <p class="eyebrow">CHAPTER 07 · LET’S CONNECT</p>
             <h2 class="section-title" id="contact-title">Let’s build something <em>extraordinary.</em></h2>
-            <div class="mobile-lead-row">
+            <div class="mobile-lead-row mobile-lead-row-compact">
               <p class="section-lead">
                 Always happy to chat with engineering leaders, technical recruiters, and builders working on high-scale consumer systems or applied GenAI.
               </p>
 
-              <figure class="mobile-scene-stage" aria-hidden="true">
+              <figure class="mobile-scene-stage mobile-scene-contact" aria-hidden="true">
                 <img src="assets/images/scenes/contact-3d.webp" alt="" width="1344" height="756">
               </figure>
             </div>
@@ -992,7 +1107,7 @@
               </a>
             </div>
 
-            <!-- Send a Quick Note Card (Pre-filled Gmail Compose + Default Email App) -->
+            <!-- Send a Quick Note Card (Pre-filled Gmail Compose + Default Mail App) -->
             <form id="quick-note-form" class="glass-panel quick-note-card" novalidate>
               <div class="quick-note-head">
                 <span class="quick-note-kicker">✦ SEND A QUICK NOTE</span>
@@ -1047,33 +1162,44 @@
         </div>
 
         <footer class="site-footer">
-          <span>© <span id="year">2027</span> Nikitha Reddy · Bengaluru, India · Interactive 3D Portfolio</span>
+          <span>© <span id="year">2027</span> Nikitha Reddy · Bengaluru, India</span>
           <a href="#about">Back to top ↑</a>
         </footer>
       </section>
     </main>
 
-    <!-- Project Full-Details Glass Modal (Top-Level Stacking Context Above Fixed Navbar) -->
+    <!-- Zoomed-In Interactive Monitor Modal (Scrollable Screen Interior + Prev/Next Project Switcher) -->
     <div id="project-modal" class="project-modal" role="dialog" aria-modal="true" aria-labelledby="pm-title" hidden>
       <div class="project-modal-backdrop" data-modal-close></div>
-      <div class="glass-panel project-modal-card">
-        <button id="pm-close" class="pm-close" type="button" aria-label="Close project details" data-modal-close>✕</button>
-        <div class="pm-media" id="pm-media">
-          <img id="pm-img" src="assets/images/projects/girlscript-outreach-thumb.webp" alt="Education Outreach Platform preview" width="1200" height="675">
-          <span class="project-badge" id="pm-badge"></span>
-        </div>
-        <div class="pm-body">
-          <div class="pm-meta">
-            <span id="pm-org"></span>
-            <span id="pm-date"></span>
+      <div class="glass-panel project-modal-card monitor-zoom-frame">
+        <div class="pm-monitor-chrome">
+          <span class="mon-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="pm-chrome-label" id="pm-chrome-label">WORKSTATION DISPLAY · SCROLL INSIDE FOR FULL SPECS</span>
+          <div class="pm-chrome-nav">
+            <button id="pm-prev" class="pm-nav-btn" type="button" aria-label="Previous project" title="Previous project">←</button>
+            <button id="pm-next" class="pm-nav-btn" type="button" aria-label="Next project" title="Next project">→</button>
+            <button id="pm-close" class="pm-close" type="button" aria-label="Close expanded monitor" data-modal-close>✕</button>
           </div>
-          <h3 id="pm-title"></h3>
-          <p id="pm-summary"></p>
-          <ul class="pm-highlights" id="pm-highlights"></ul>
-          <div class="pm-footer">
-            <div class="chip-row" id="pm-tags"></div>
-            <div class="pm-actions">
-              <a id="pm-link" class="btn btn-primary btn-sm" href="#" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+        </div>
+        <div class="pm-scroll-viewport" id="pm-scroll-viewport">
+          <div class="pm-media" id="pm-media">
+            <img id="pm-img" src="assets/images/projects/girlscript-outreach-thumb.webp" alt="Education Outreach Platform preview" width="1200" height="675">
+            <span class="project-badge" id="pm-badge"></span>
+          </div>
+          <div class="pm-body">
+            <div class="pm-meta">
+              <span id="pm-org"></span>
+              <span id="pm-date"></span>
+            </div>
+            <h3 id="pm-title"></h3>
+            <p id="pm-summary"></p>
+            <div class="pm-section-label">ARCHITECTURE &amp; ENGINEERING HIGHLIGHTS</div>
+            <ul class="pm-highlights" id="pm-highlights"></ul>
+            <div class="pm-footer">
+              <div class="chip-row" id="pm-tags"></div>
+              <div class="pm-actions">
+                <a id="pm-link" class="btn btn-primary btn-sm" href="#" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+              </div>
             </div>
           </div>
         </div>
@@ -1082,7 +1208,7 @@
 
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-    <script src="js/world3d.js" defer></script>
-    <script src="js/site.js?v=2" defer></script>
+    <script src="js/world3d.js?v=8" defer></script>
+    <script src="js/site.js?v=8" defer></script>
   </body>
 </html>
