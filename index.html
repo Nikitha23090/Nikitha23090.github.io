@@ -982,15 +982,12 @@
               </a>
             </div>
 
-            <!-- Send a Quick Note Card (Instant Email Notification via FormSubmit + Mailto Fallback) -->
+            <!-- Send a Quick Note Card (Pre-filled Gmail Compose + Default Email App) -->
             <form id="quick-note-form" class="glass-panel quick-note-card" novalidate>
               <div class="quick-note-head">
                 <span class="quick-note-kicker">✦ SEND A QUICK NOTE</span>
-                <span class="quick-note-status" id="quick-note-status" aria-live="polite">Direct to inbox</span>
+                <span class="quick-note-status" id="quick-note-status" aria-live="polite">Pre-filled Gmail draft</span>
               </div>
-
-              <!-- Honeypot field for bot filtering -->
-              <input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden>
 
               <div class="quick-note-inputs">
                 <input
@@ -1007,9 +1004,8 @@
                   class="note-input"
                   type="email"
                   name="email"
-                  placeholder="Your email (for reply)"
+                  placeholder="Your email (optional)"
                   autocomplete="email"
-                  required
                 >
                 <input
                   id="note-message"
@@ -1027,8 +1023,8 @@
                   Bengaluru, India
                 </span>
                 <div class="quick-note-actions">
-                  <button id="note-mailto-btn" class="btn btn-secondary btn-sm" type="button">Open in Email</button>
-                  <button id="note-submit-btn" class="btn btn-primary btn-sm" type="submit">Send Note ✈</button>
+                  <button id="note-mailto-btn" class="btn btn-secondary btn-sm" type="button">Mail App</button>
+                  <button id="note-submit-btn" class="btn btn-primary btn-sm" type="submit">Send via Gmail ✈</button>
                 </div>
               </div>
             </form>
@@ -1077,6 +1073,6 @@
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
     <script src="js/world3d.js" defer></script>
-    <script src="js/site.js" defer></script>
+    <script src="js/site.js?v=2" defer></script>
   </body>
 </html>

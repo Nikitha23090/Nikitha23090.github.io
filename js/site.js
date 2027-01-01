@@ -524,92 +524,63 @@
   });
 
   /* ------------------------------------------------------------------
-     Send a Quick Note (Direct Email Notification + Mailto Fallback)
+     Send a Quick Note (Direct Pre-Filled Gmail Compose + Mail App)
      ------------------------------------------------------------------ */
   const noteForm = document.querySelector("#quick-note-form");
   const noteName = document.querySelector("#note-name");
   const noteEmail = document.querySelector("#note-email");
   const noteMsg = document.querySelector("#note-message");
   const noteStatus = document.querySelector("#quick-note-status");
-  const noteSubmitBtn = document.querySelector("#note-submit-btn");
   const noteMailtoBtn = document.querySelector("#note-mailto-btn");
 
-  function openMailtoDraft() {
+  function buildNotePayload() {
     const name = (noteName?.value || "").trim();
     const sender = (noteEmail?.value || "").trim();
     const msg = (noteMsg?.value || "").trim();
-    const subject = encodeURIComponent(name ? `Portfolio Note from ${name}` : "Hello Nikitha!");
-    const body = encodeURIComponent(
-      `${msg || "Hi Nikitha, I'd love to connect!"}\n\n— ${name || "Portfolio Visitor"}${sender ? ` (${sender})` : ""}`
-    );
-    window.location.href = `mailto:nikithareddy2309@gmail.com?subject=${subject}&body=${body}`;
+    const subject = name ? `Portfolio Note from ${name}` : "Hello Nikitha!";
+    const body = `${msg || "Hi Nikitha, I'd love to connect!"}\n\n— ${name || "Portfolio Visitor"}${sender ? ` (${sender})` : ""}`;
+    return { name, sender, msg, subject, body };
   }
 
-  noteMailtoBtn?.addEventListener("click", openMailtoDraft);
+  function openMailtoDraft() {
+    const { subject, body } = buildNotePayload();
+    window.location.href = `mailto:nikithareddy2309@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  }
 
-  noteForm?.addEventListener("submit", async (event) => {
+  noteMailtoBtn?.addEventListener("click", () => {
+    if (noteStatus) {
+      noteStatus.textContent = "Opened in mail app ✓";
+      noteStatus.className = "quick-note-status is-success";
+    }
+    showToast("Opening your default email app…");
+    openMailtoDraft();
+  });
+
+  noteForm?.addEventListener("submit", (event) => {
     event.preventDefault();
-    const name = (noteName?.value || "").trim();
-    const email = (noteEmail?.value || "").trim();
-    const message = (noteMsg?.value || "").trim();
+    const { name, msg, subject, body } = buildNotePayload();
 
-    if (!name || !email || !message) {
+    if (!name || !msg) {
       if (noteStatus) {
-        noteStatus.textContent = "Please fill name, email & message";
+        noteStatus.textContent = "Please enter your name & message";
         noteStatus.className = "quick-note-status is-error";
       }
-      showToast("Please complete all three fields");
+      showToast("Please enter your name and message");
       return;
     }
 
-    if (noteSubmitBtn) {
-      noteSubmitBtn.disabled = true;
-      noteSubmitBtn.textContent = "Sending…";
+    const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=nikithareddy2309@gmail.com&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    const popup = window.open(gmailUrl, "_blank", "noopener,noreferrer");
+    if (!popup) {
+      window.location.href = gmailUrl;
     }
+
     if (noteStatus) {
-      noteStatus.textContent = "Delivering to Nikitha’s inbox…";
-      noteStatus.className = "quick-note-status";
+      noteStatus.textContent = "Opened in Gmail ✓";
+      noteStatus.className = "quick-note-status is-success";
     }
-
-    try {
-      const res = await fetch("https://formsubmit.co/ajax/nikithareddy2309@gmail.com", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json"
-        },
-        body: JSON.stringify({
-          name,
-          email,
-          message,
-          _subject: `Portfolio Quick Note from ${name}`,
-          _replyto: email,
-          _template: "table"
-        })
-      });
-
-      if (!res.ok) throw new Error("Delivery failed");
-
-      noteForm.reset();
-      if (noteStatus) {
-        noteStatus.textContent = "Sent to Nikitha’s inbox ✓";
-        noteStatus.className = "quick-note-status is-success";
-      }
-      showToast("Note sent! Nikitha will receive an email notification.");
-      window.NikithaWorld3D?.triggerBurst(window.innerWidth * 0.74, window.innerHeight * 0.53, true);
-    } catch {
-      if (noteStatus) {
-        noteStatus.textContent = "Opening email client instead…";
-        noteStatus.className = "quick-note-status is-error";
-      }
-      showToast("Direct delivery blocked — opening email app");
-      openMailtoDraft();
-    } finally {
-      if (noteSubmitBtn) {
-        noteSubmitBtn.disabled = false;
-        noteSubmitBtn.textContent = "Send Note ✈";
-      }
-    }
+    showToast("Pre-filled Gmail draft opened — just hit Send!");
+    window.NikithaWorld3D?.triggerBurst(window.innerWidth * 0.74, window.innerHeight * 0.53, true);
   });
 
   const coffeeBtn = document.querySelector("#coffee-farewell-btn");
